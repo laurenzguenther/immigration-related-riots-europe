@@ -1,0 +1,15 @@
+# Figure captions
+
+All figures show the main series (clear and borderline events) and are written by `reproduce.py`. Figure 1 uses complete years only (1948–2025); 2026 is partial. The event-type figures use these colours: riots by immigrants dark blue, riots by natives red, native–immigrant clashes purple, inter-immigrant clashes ochre.
+
+**Figure 1. Large immigration-related riots in Europe by type.** The lines are smoothed annual event counts; the smoothing (a Gaussian kernel with a standard deviation of 1.6 years) spreads each event over a few surrounding years, so the lines show waves rather than exact yearly numbers. The partial year 2026 is omitted. 1948–2025. The plot uses one panel; the 11-year block comparison of the text is in `results/blocks_11_years.csv`.
+
+**Figure 2. Main-series events by host country and 11-year block, 1948–30 November 2026.** Cells give event counts; the top row is the total for Europe. The blocks are counted back from 2026: the first block covers only 1948–49 and the last runs to 30 November 2026, so counts in these two columns cover fewer years. Countries are ordered by their total over the whole series.
+
+**Figure 3. Spread and crowd scores, five-year sums.** Bars: sum of the ordinal spread score (left; 1 to 4 for 1, 2–5, 6–50 and more than 50 localities) and crowd score (right; 1 to 4 for dozens, hundreds, thousands and tens of thousands of violent participants) over three windows: the highest earlier window, 2020–24 and 2021–25. Whiskers are coding ranges, not confidence intervals: the lower end uses every event's lowest recorded alternative score and the upper end its highest. A ratio of score sums is not a ratio of participants or damage.
+
+**Figure 4. Origins of immigrant riots and targets of native riots, 1948–30 November 2026.** Left: immigrant riots by assigned origin group; the 13 origin-undetermined riots are excluded. The bars use the same palette as the event types; they do not encode event types. Right: 20 of the 42 native riots by identified target group; 18 mixed or unknown and four inapplicable target-group records are excluded.
+
+**Figure 5. Origin of immigrant riots against population, five countries, 1990–2024.** France, Germany, the Netherlands, Sweden and the United Kingdom. Dark bars: share of the immigrant-riot episodes with an assigned origin (32 episodes; 9 origin-undetermined episodes excluded). Light bars: share of the immigrant-origin population, that is immigrants and their descendants, including estimated later generations (components in `data/population_components.csv`), not of the total population; the population figures are anchored around 2020. Whiskers on the population bars are the range across the stated population assumptions, not confidence intervals. Other immigrant origins have one assigned riot in the window (Harehills 2024, borderline).
+
+**Figure 6. Immediate triggers by event type.** Share of each event type's main-series events by immediate trigger; `n` is the number of events of the type.

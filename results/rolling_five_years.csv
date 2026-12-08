@@ -1,0 +1,371 @@
+start,end,direction,events,spread_main,spread_lower,spread_upper,crowd_main,crowd_lower,crowd_upper
+1948,1952,all,1,1,1,1,3,2,3
+1948,1952,immigrant riot,0,0,0,0,0,0,0
+1948,1952,native riot,1,1,1,1,3,2,3
+1948,1952,native–immigrant clash,0,0,0,0,0,0,0
+1948,1952,inter-immigrant clash,0,0,0,0,0,0,0
+1949,1953,all,1,1,1,1,3,3,3
+1949,1953,immigrant riot,1,1,1,1,3,3,3
+1949,1953,native riot,0,0,0,0,0,0,0
+1949,1953,native–immigrant clash,0,0,0,0,0,0,0
+1949,1953,inter-immigrant clash,0,0,0,0,0,0,0
+1950,1954,all,1,1,1,1,3,3,3
+1950,1954,immigrant riot,1,1,1,1,3,3,3
+1950,1954,native riot,0,0,0,0,0,0,0
+1950,1954,native–immigrant clash,0,0,0,0,0,0,0
+1950,1954,inter-immigrant clash,0,0,0,0,0,0,0
+1951,1955,all,1,1,1,1,3,3,3
+1951,1955,immigrant riot,1,1,1,1,3,3,3
+1951,1955,native riot,0,0,0,0,0,0,0
+1951,1955,native–immigrant clash,0,0,0,0,0,0,0
+1951,1955,inter-immigrant clash,0,0,0,0,0,0,0
+1952,1956,all,1,1,1,1,3,3,3
+1952,1956,immigrant riot,1,1,1,1,3,3,3
+1952,1956,native riot,0,0,0,0,0,0,0
+1952,1956,native–immigrant clash,0,0,0,0,0,0,0
+1952,1956,inter-immigrant clash,0,0,0,0,0,0,0
+1953,1957,all,1,1,1,1,3,3,3
+1953,1957,immigrant riot,1,1,1,1,3,3,3
+1953,1957,native riot,0,0,0,0,0,0,0
+1953,1957,native–immigrant clash,0,0,0,0,0,0,0
+1953,1957,inter-immigrant clash,0,0,0,0,0,0,0
+1954,1958,all,2,3,2,3,5,4,5
+1954,1958,immigrant riot,0,0,0,0,0,0,0
+1954,1958,native riot,1,2,1,2,2,2,2
+1954,1958,native–immigrant clash,1,1,1,1,3,2,3
+1954,1958,inter-immigrant clash,0,0,0,0,0,0,0
+1955,1959,all,2,3,2,3,5,4,5
+1955,1959,immigrant riot,0,0,0,0,0,0,0
+1955,1959,native riot,1,2,1,2,2,2,2
+1955,1959,native–immigrant clash,1,1,1,1,3,2,3
+1955,1959,inter-immigrant clash,0,0,0,0,0,0,0
+1956,1960,all,2,3,2,3,5,4,5
+1956,1960,immigrant riot,0,0,0,0,0,0,0
+1956,1960,native riot,1,2,1,2,2,2,2
+1956,1960,native–immigrant clash,1,1,1,1,3,2,3
+1956,1960,inter-immigrant clash,0,0,0,0,0,0,0
+1957,1961,all,4,6,5,6,9,7,10
+1957,1961,immigrant riot,0,0,0,0,0,0,0
+1957,1961,native riot,2,3,2,3,4,4,5
+1957,1961,native–immigrant clash,2,3,3,3,5,3,5
+1957,1961,inter-immigrant clash,0,0,0,0,0,0,0
+1958,1962,all,5,7,6,7,11,9,13
+1958,1962,immigrant riot,0,0,0,0,0,0,0
+1958,1962,native riot,3,4,3,4,6,6,8
+1958,1962,native–immigrant clash,2,3,3,3,5,3,5
+1958,1962,inter-immigrant clash,0,0,0,0,0,0,0
+1959,1963,all,3,4,4,4,6,5,8
+1959,1963,immigrant riot,0,0,0,0,0,0,0
+1959,1963,native riot,2,2,2,2,4,4,6
+1959,1963,native–immigrant clash,1,2,2,2,2,1,2
+1959,1963,inter-immigrant clash,0,0,0,0,0,0,0
+1960,1964,all,3,4,4,4,6,5,8
+1960,1964,immigrant riot,0,0,0,0,0,0,0
+1960,1964,native riot,2,2,2,2,4,4,6
+1960,1964,native–immigrant clash,1,2,2,2,2,1,2
+1960,1964,inter-immigrant clash,0,0,0,0,0,0,0
+1961,1965,all,3,4,4,4,6,5,8
+1961,1965,immigrant riot,0,0,0,0,0,0,0
+1961,1965,native riot,2,2,2,2,4,4,6
+1961,1965,native–immigrant clash,1,2,2,2,2,1,2
+1961,1965,inter-immigrant clash,0,0,0,0,0,0,0
+1962,1966,all,1,1,1,1,2,2,3
+1962,1966,immigrant riot,0,0,0,0,0,0,0
+1962,1966,native riot,1,1,1,1,2,2,3
+1962,1966,native–immigrant clash,0,0,0,0,0,0,0
+1962,1966,inter-immigrant clash,0,0,0,0,0,0,0
+1963,1967,all,0,0,0,0,0,0,0
+1963,1967,immigrant riot,0,0,0,0,0,0,0
+1963,1967,native riot,0,0,0,0,0,0,0
+1963,1967,native–immigrant clash,0,0,0,0,0,0,0
+1963,1967,inter-immigrant clash,0,0,0,0,0,0,0
+1964,1968,all,0,0,0,0,0,0,0
+1964,1968,immigrant riot,0,0,0,0,0,0,0
+1964,1968,native riot,0,0,0,0,0,0,0
+1964,1968,native–immigrant clash,0,0,0,0,0,0,0
+1964,1968,inter-immigrant clash,0,0,0,0,0,0,0
+1965,1969,all,0,0,0,0,0,0,0
+1965,1969,immigrant riot,0,0,0,0,0,0,0
+1965,1969,native riot,0,0,0,0,0,0,0
+1965,1969,native–immigrant clash,0,0,0,0,0,0,0
+1965,1969,inter-immigrant clash,0,0,0,0,0,0,0
+1966,1970,all,0,0,0,0,0,0,0
+1966,1970,immigrant riot,0,0,0,0,0,0,0
+1966,1970,native riot,0,0,0,0,0,0,0
+1966,1970,native–immigrant clash,0,0,0,0,0,0,0
+1966,1970,inter-immigrant clash,0,0,0,0,0,0,0
+1967,1971,all,0,0,0,0,0,0,0
+1967,1971,immigrant riot,0,0,0,0,0,0,0
+1967,1971,native riot,0,0,0,0,0,0,0
+1967,1971,native–immigrant clash,0,0,0,0,0,0,0
+1967,1971,inter-immigrant clash,0,0,0,0,0,0,0
+1968,1972,all,1,1,1,1,2,2,2
+1968,1972,immigrant riot,0,0,0,0,0,0,0
+1968,1972,native riot,1,1,1,1,2,2,2
+1968,1972,native–immigrant clash,0,0,0,0,0,0,0
+1968,1972,inter-immigrant clash,0,0,0,0,0,0,0
+1969,1973,all,1,1,1,1,2,2,2
+1969,1973,immigrant riot,0,0,0,0,0,0,0
+1969,1973,native riot,1,1,1,1,2,2,2
+1969,1973,native–immigrant clash,0,0,0,0,0,0,0
+1969,1973,inter-immigrant clash,0,0,0,0,0,0,0
+1970,1974,all,1,1,1,1,2,2,2
+1970,1974,immigrant riot,0,0,0,0,0,0,0
+1970,1974,native riot,1,1,1,1,2,2,2
+1970,1974,native–immigrant clash,0,0,0,0,0,0,0
+1970,1974,inter-immigrant clash,0,0,0,0,0,0,0
+1971,1975,all,2,2,2,2,4,4,4
+1971,1975,immigrant riot,0,0,0,0,0,0,0
+1971,1975,native riot,2,2,2,2,4,4,4
+1971,1975,native–immigrant clash,0,0,0,0,0,0,0
+1971,1975,inter-immigrant clash,0,0,0,0,0,0,0
+1972,1976,all,4,4,4,4,8,8,9
+1972,1976,immigrant riot,1,1,1,1,2,2,3
+1972,1976,native riot,3,3,3,3,6,6,6
+1972,1976,native–immigrant clash,0,0,0,0,0,0,0
+1972,1976,inter-immigrant clash,0,0,0,0,0,0,0
+1973,1977,all,4,4,4,4,9,8,10
+1973,1977,immigrant riot,2,2,2,2,5,4,6
+1973,1977,native riot,2,2,2,2,4,4,4
+1973,1977,native–immigrant clash,0,0,0,0,0,0,0
+1973,1977,inter-immigrant clash,0,0,0,0,0,0,0
+1974,1978,all,4,4,4,4,9,8,10
+1974,1978,immigrant riot,2,2,2,2,5,4,6
+1974,1978,native riot,2,2,2,2,4,4,4
+1974,1978,native–immigrant clash,0,0,0,0,0,0,0
+1974,1978,inter-immigrant clash,0,0,0,0,0,0,0
+1975,1979,all,7,8,8,8,14,13,16
+1975,1979,immigrant riot,3,3,3,3,7,6,9
+1975,1979,native riot,2,2,2,2,4,4,4
+1975,1979,native–immigrant clash,1,1,1,1,1,1,1
+1975,1979,inter-immigrant clash,1,2,2,2,2,2,2
+1976,1980,all,7,8,8,8,14,13,16
+1976,1980,immigrant riot,4,4,4,4,9,8,11
+1976,1980,native riot,1,1,1,1,2,2,2
+1976,1980,native–immigrant clash,1,1,1,1,1,1,1
+1976,1980,inter-immigrant clash,1,2,2,2,2,2,2
+1977,1981,all,9,12,10,12,20,16,23
+1977,1981,immigrant riot,7,9,7,9,17,13,20
+1977,1981,native riot,0,0,0,0,0,0,0
+1977,1981,native–immigrant clash,1,1,1,1,1,1,1
+1977,1981,inter-immigrant clash,1,2,2,2,2,2,2
+1978,1982,all,8,11,9,11,17,14,20
+1978,1982,immigrant riot,6,8,6,8,14,11,17
+1978,1982,native riot,0,0,0,0,0,0,0
+1978,1982,native–immigrant clash,1,1,1,1,1,1,1
+1978,1982,inter-immigrant clash,1,2,2,2,2,2,2
+1979,1983,all,8,11,9,11,17,14,20
+1979,1983,immigrant riot,6,8,6,8,14,11,17
+1979,1983,native riot,0,0,0,0,0,0,0
+1979,1983,native–immigrant clash,1,1,1,1,1,1,1
+1979,1983,inter-immigrant clash,1,2,2,2,2,2,2
+1980,1984,all,5,7,5,7,12,9,14
+1980,1984,immigrant riot,5,7,5,7,12,9,14
+1980,1984,native riot,0,0,0,0,0,0,0
+1980,1984,native–immigrant clash,0,0,0,0,0,0,0
+1980,1984,inter-immigrant clash,0,0,0,0,0,0,0
+1981,1985,all,7,9,7,9,17,14,19
+1981,1985,immigrant riot,7,9,7,9,17,14,19
+1981,1985,native riot,0,0,0,0,0,0,0
+1981,1985,native–immigrant clash,0,0,0,0,0,0,0
+1981,1985,inter-immigrant clash,0,0,0,0,0,0,0
+1982,1986,all,3,3,3,3,7,7,7
+1982,1986,immigrant riot,3,3,3,3,7,7,7
+1982,1986,native riot,0,0,0,0,0,0,0
+1982,1986,native–immigrant clash,0,0,0,0,0,0,0
+1982,1986,inter-immigrant clash,0,0,0,0,0,0,0
+1983,1987,all,3,3,3,3,7,7,7
+1983,1987,immigrant riot,3,3,3,3,7,7,7
+1983,1987,native riot,0,0,0,0,0,0,0
+1983,1987,native–immigrant clash,0,0,0,0,0,0,0
+1983,1987,inter-immigrant clash,0,0,0,0,0,0,0
+1984,1988,all,3,3,3,3,7,7,7
+1984,1988,immigrant riot,3,3,3,3,7,7,7
+1984,1988,native riot,0,0,0,0,0,0,0
+1984,1988,native–immigrant clash,0,0,0,0,0,0,0
+1984,1988,inter-immigrant clash,0,0,0,0,0,0,0
+1985,1989,all,4,4,4,4,9,8,9
+1985,1989,immigrant riot,3,3,3,3,7,7,7
+1985,1989,native riot,0,0,0,0,0,0,0
+1985,1989,native–immigrant clash,1,1,1,1,2,1,2
+1985,1989,inter-immigrant clash,0,0,0,0,0,0,0
+1986,1990,all,3,3,3,3,5,4,5
+1986,1990,immigrant riot,1,1,1,1,2,2,2
+1986,1990,native riot,1,1,1,1,1,1,1
+1986,1990,native–immigrant clash,1,1,1,1,2,1,2
+1986,1990,inter-immigrant clash,0,0,0,0,0,0,0
+1987,1991,all,7,7,7,9,13,12,13
+1987,1991,immigrant riot,3,3,3,3,6,6,6
+1987,1991,native riot,3,3,3,5,5,5,5
+1987,1991,native–immigrant clash,1,1,1,1,2,1,2
+1987,1991,inter-immigrant clash,0,0,0,0,0,0,0
+1988,1992,all,12,12,12,14,23,21,23
+1988,1992,immigrant riot,3,3,3,3,6,6,6
+1988,1992,native riot,8,8,8,10,15,14,15
+1988,1992,native–immigrant clash,1,1,1,1,2,1,2
+1988,1992,inter-immigrant clash,0,0,0,0,0,0,0
+1989,1993,all,13,14,13,16,25,23,25
+1989,1993,immigrant riot,4,5,4,5,8,8,8
+1989,1993,native riot,8,8,8,10,15,14,15
+1989,1993,native–immigrant clash,1,1,1,1,2,1,2
+1989,1993,inter-immigrant clash,0,0,0,0,0,0,0
+1990,1994,all,13,16,14,18,25,24,25
+1990,1994,immigrant riot,5,8,6,8,10,10,10
+1990,1994,native riot,8,8,8,10,15,14,15
+1990,1994,native–immigrant clash,0,0,0,0,0,0,0
+1990,1994,inter-immigrant clash,0,0,0,0,0,0,0
+1991,1995,all,13,16,14,18,26,24,26
+1991,1995,immigrant riot,5,8,6,8,11,10,11
+1991,1995,native riot,8,8,8,10,15,14,15
+1991,1995,native–immigrant clash,0,0,0,0,0,0,0
+1991,1995,inter-immigrant clash,0,0,0,0,0,0,0
+1992,1996,all,9,12,10,12,18,16,18
+1992,1996,immigrant riot,3,6,4,6,7,6,7
+1992,1996,native riot,6,6,6,6,11,10,11
+1992,1996,native–immigrant clash,0,0,0,0,0,0,0
+1992,1996,inter-immigrant clash,0,0,0,0,0,0,0
+1993,1997,all,5,8,6,8,10,9,10
+1993,1997,immigrant riot,4,7,5,7,9,8,9
+1993,1997,native riot,1,1,1,1,1,1,1
+1993,1997,native–immigrant clash,0,0,0,0,0,0,0
+1993,1997,inter-immigrant clash,0,0,0,0,0,0,0
+1994,1998,all,5,7,6,8,10,9,10
+1994,1998,immigrant riot,4,6,5,7,9,8,9
+1994,1998,native riot,1,1,1,1,1,1,1
+1994,1998,native–immigrant clash,0,0,0,0,0,0,0
+1994,1998,inter-immigrant clash,0,0,0,0,0,0,0
+1995,1999,all,7,7,7,8,14,13,14
+1995,1999,immigrant riot,5,5,5,6,11,10,11
+1995,1999,native riot,2,2,2,2,3,3,3
+1995,1999,native–immigrant clash,0,0,0,0,0,0,0
+1995,1999,inter-immigrant clash,0,0,0,0,0,0,0
+1996,2000,all,6,6,6,8,13,12,13
+1996,2000,immigrant riot,4,4,4,5,8,8,8
+1996,2000,native riot,2,2,2,3,5,4,5
+1996,2000,native–immigrant clash,0,0,0,0,0,0,0
+1996,2000,inter-immigrant clash,0,0,0,0,0,0,0
+1997,2001,all,10,10,10,14,21,20,21
+1997,2001,immigrant riot,5,5,5,6,10,10,10
+1997,2001,native riot,2,2,2,3,5,4,5
+1997,2001,native–immigrant clash,3,3,3,5,6,6,6
+1997,2001,inter-immigrant clash,0,0,0,0,0,0,0
+1998,2002,all,10,10,10,14,21,20,21
+1998,2002,immigrant riot,5,5,5,6,10,10,10
+1998,2002,native riot,2,2,2,3,5,4,5
+1998,2002,native–immigrant clash,3,3,3,5,6,6,6
+1998,2002,inter-immigrant clash,0,0,0,0,0,0,0
+1999,2003,all,10,10,10,13,21,20,21
+1999,2003,immigrant riot,4,4,4,4,8,8,8
+1999,2003,native riot,3,3,3,4,7,6,7
+1999,2003,native–immigrant clash,3,3,3,5,6,6,6
+1999,2003,inter-immigrant clash,0,0,0,0,0,0,0
+2000,2004,all,7,7,7,10,15,14,15
+2000,2004,immigrant riot,2,2,2,2,4,4,4
+2000,2004,native riot,2,2,2,3,5,4,5
+2000,2004,native–immigrant clash,3,3,3,5,6,6,6
+2000,2004,inter-immigrant clash,0,0,0,0,0,0,0
+2001,2005,all,9,12,12,14,18,16,20
+2001,2005,immigrant riot,4,7,7,7,8,7,10
+2001,2005,native riot,1,1,1,1,2,2,2
+2001,2005,native–immigrant clash,3,3,3,5,6,6,6
+2001,2005,inter-immigrant clash,1,1,1,1,2,1,2
+2002,2006,all,6,9,9,9,12,9,14
+2002,2006,immigrant riot,4,7,7,7,8,6,10
+2002,2006,native riot,1,1,1,1,2,2,2
+2002,2006,native–immigrant clash,0,0,0,0,0,0,0
+2002,2006,inter-immigrant clash,1,1,1,1,2,1,2
+2003,2007,all,7,12,11,12,14,9,17
+2003,2007,immigrant riot,4,9,8,9,8,5,10
+2003,2007,native riot,1,1,1,1,2,2,2
+2003,2007,native–immigrant clash,1,1,1,1,2,1,3
+2003,2007,inter-immigrant clash,1,1,1,1,2,1,2
+2004,2008,all,10,17,15,18,20,13,23
+2004,2008,immigrant riot,7,14,12,15,14,9,16
+2004,2008,native riot,1,1,1,1,2,2,2
+2004,2008,native–immigrant clash,1,1,1,1,2,1,3
+2004,2008,inter-immigrant clash,1,1,1,1,2,1,2
+2005,2009,all,14,22,20,26,28,20,32
+2005,2009,immigrant riot,10,18,16,22,20,14,23
+2005,2009,native riot,1,1,1,1,2,2,2
+2005,2009,native–immigrant clash,2,2,2,2,4,3,5
+2005,2009,inter-immigrant clash,1,1,1,1,2,1,2
+2006,2010,all,18,23,21,27,34,27,39
+2006,2010,immigrant riot,10,15,13,19,18,13,20
+2006,2010,native riot,3,3,3,3,6,6,7
+2006,2010,native–immigrant clash,4,4,4,4,8,6,10
+2006,2010,inter-immigrant clash,1,1,1,1,2,2,2
+2007,2011,all,23,31,27,36,45,38,52
+2007,2011,immigrant riot,13,21,17,25,25,20,29
+2007,2011,native riot,4,4,4,5,8,8,9
+2007,2011,native–immigrant clash,5,5,5,5,10,8,12
+2007,2011,inter-immigrant clash,1,1,1,1,2,2,2
+2008,2012,all,23,29,26,34,44,38,50
+2008,2012,immigrant riot,13,19,16,23,25,20,29
+2008,2012,native riot,4,4,4,5,8,8,9
+2008,2012,native–immigrant clash,4,4,4,4,8,7,9
+2008,2012,inter-immigrant clash,2,2,2,2,3,3,3
+2009,2013,all,20,25,22,30,38,34,44
+2009,2013,immigrant riot,11,16,13,20,21,18,25
+2009,2013,native riot,3,3,3,4,6,6,7
+2009,2013,native–immigrant clash,4,4,4,4,8,7,9
+2009,2013,inter-immigrant clash,2,2,2,2,3,3,3
+2010,2014,all,21,29,25,31,39,36,48
+2010,2014,immigrant riot,10,17,13,18,19,17,23
+2010,2014,native riot,5,5,5,6,9,9,12
+2010,2014,native–immigrant clash,3,3,3,3,6,5,7
+2010,2014,inter-immigrant clash,3,4,4,4,5,5,6
+2011,2015,all,19,29,24,31,37,33,44
+2011,2015,immigrant riot,10,19,14,20,22,18,25
+2011,2015,native riot,6,6,6,7,10,10,13
+2011,2015,native–immigrant clash,1,1,1,1,2,2,2
+2011,2015,inter-immigrant clash,2,3,3,3,3,3,4
+2012,2016,all,18,26,23,27,34,29,40
+2012,2016,immigrant riot,8,15,12,16,18,14,19
+2012,2016,native riot,7,7,7,7,11,11,15
+2012,2016,native–immigrant clash,0,0,0,0,0,0,0
+2012,2016,inter-immigrant clash,3,4,4,4,5,4,6
+2013,2017,all,19,28,25,30,37,32,43
+2013,2017,immigrant riot,9,17,14,19,20,16,21
+2013,2017,native riot,7,7,7,7,11,11,15
+2013,2017,native–immigrant clash,0,0,0,0,0,0,0
+2013,2017,inter-immigrant clash,3,4,4,4,6,5,7
+2014,2018,all,21,29,27,31,41,34,47
+2014,2018,immigrant riot,9,16,14,18,20,15,21
+2014,2018,native riot,9,9,9,9,15,14,19
+2014,2018,native–immigrant clash,0,0,0,0,0,0,0
+2014,2018,inter-immigrant clash,3,4,4,4,6,5,7
+2015,2019,all,19,25,24,28,38,29,41
+2015,2019,immigrant riot,10,16,15,19,22,15,23
+2015,2019,native riot,7,7,7,7,12,11,14
+2015,2019,native–immigrant clash,0,0,0,0,0,0,0
+2015,2019,inter-immigrant clash,2,2,2,2,4,3,4
+2016,2020,all,22,27,27,31,44,36,47
+2016,2020,immigrant riot,12,16,16,20,25,20,27
+2016,2020,native riot,5,6,6,6,10,8,11
+2016,2020,native–immigrant clash,0,0,0,0,0,0,0
+2016,2020,inter-immigrant clash,5,5,5,5,9,8,9
+2017,2021,all,20,24,24,28,41,34,43
+2017,2021,immigrant riot,12,15,15,19,24,19,26
+2017,2021,native riot,3,4,4,4,7,5,7
+2017,2021,native–immigrant clash,0,0,0,0,0,0,0
+2017,2021,inter-immigrant clash,5,5,5,5,10,10,10
+2018,2022,all,22,31,29,35,45,37,48
+2018,2022,immigrant riot,14,22,20,26,28,23,31
+2018,2022,native riot,3,4,4,4,7,5,7
+2018,2022,native–immigrant clash,0,0,0,0,0,0,0
+2018,2022,inter-immigrant clash,5,5,5,5,10,9,10
+2019,2023,all,28,42,38,45,58,49,63
+2019,2023,immigrant riot,17,29,25,32,34,28,39
+2019,2023,native riot,2,3,3,3,5,4,5
+2019,2023,native–immigrant clash,1,2,2,2,2,2,2
+2019,2023,inter-immigrant clash,8,8,8,8,17,15,17
+2020,2024,all,30,45,41,47,63,53,67
+2020,2024,immigrant riot,17,28,24,30,34,28,38
+2020,2024,native riot,4,7,7,7,10,8,10
+2020,2024,native–immigrant clash,1,2,2,2,2,2,2
+2020,2024,inter-immigrant clash,8,8,8,8,17,15,17
+2021,2025,all,28,45,39,46,60,49,63
+2021,2025,immigrant riot,13,24,20,25,26,20,29
+2021,2025,native riot,8,12,11,12,18,15,18
+2021,2025,native–immigrant clash,2,4,3,4,4,4,4
+2021,2025,inter-immigrant clash,5,5,5,5,12,10,12

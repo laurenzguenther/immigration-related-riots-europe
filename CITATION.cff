@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Immigration-related riots in Europe, 1948–2026"
+version: "6.9"
+date-released: "2026-12-07"
+type: dataset
+authors:
+  - family-names: "Günther"
+    given-names: "Laurenz"
+license: CC-BY-4.0
+abstract: >-
+  Event dataset of riots connected to immigration in Europe from 1948 to
+  30 November 2026: 371 reviewed candidates, of which 145 form the main
+  series under documented inclusion rules, with sources, coded gate facts,
+  origin assignments, population estimates for five countries (and an approximate population for 32 European countries), and code that
+  reproduces the tables and figures supplied with this dataset.
+keywords:
+  - riots
+  - immigration
+  - Europe
+  - event data
+  - political violence

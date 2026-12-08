@@ -1,0 +1,224 @@
+{
+  "version": "6.9",
+  "prepared": "2026-12-07",
+  "files": {
+    "CITATION.cff": {
+      "sha256": "bc9bc075c2920ab8444d7468d3e5a432de323fb0b36f29f9b06efbf7f10c0d98",
+      "bytes": 796
+    },
+    "DATA_SOURCES_AND_RIGHTS.md": {
+      "sha256": "85eeda989593e3af4e50fa1d260fd1ded19954a1e3eabb18a8627258c8a0b7a1",
+      "bytes": 15078
+    },
+    "LICENSE-CODE": {
+      "sha256": "19e2de379c47138545f7f46e8468216c0d1be68d6d7b678bdc0793484be6213e",
+      "bytes": 1073
+    },
+    "LICENSE-DATA": {
+      "sha256": "815c7fb33f73da0dcadfd1760189f76f034c92f072967b906b0208d3c71570b3",
+      "bytes": 1107
+    },
+    "README.md": {
+      "sha256": "0b9789a8d83d8b4fdb07d21fa51c075ad059c0b89acf9ffeaf7e28d67f80e976",
+      "bytes": 3419
+    },
+    "code/classify.py": {
+      "sha256": "1a56c726746939472d3168436692d5cfb2185b28b39c99c1bc4c08819140dd5d",
+      "bytes": 11587
+    },
+    "code/population.py": {
+      "sha256": "26b06d815dcfe6c6a27224f7c20ab8458861af3d6d091046684e6d0182b66cbd",
+      "bytes": 16503
+    },
+    "data/additional_participation.csv": {
+      "sha256": "6b67c2637db76d017f9e61a7b15535543779f8422775923b5d546049d477b2c1",
+      "bytes": 18908
+    },
+    "data/death_cases.csv": {
+      "sha256": "e16403f33ccae78ae33b343ca0b75af6bc4f1b97350fb12fde9c6678957e0674",
+      "bytes": 19592
+    },
+    "data/death_evidence.json": {
+      "sha256": "f9b83fa966ac8fb4fd2f97ac2a2fbca074895e83a65b0cfce1c6c43b996d4008",
+      "bytes": 215508
+    },
+    "data/events.csv": {
+      "sha256": "861573f6316e347c50a5fc26171bbf34b8a20a7f266f542c3160e530167256a5",
+      "bytes": 421664
+    },
+    "data/gate_facts.json": {
+      "sha256": "a92cd3c2f3ef066fe221a7eded12754339666d9fc1c8398d548db8a5c0e39e44",
+      "bytes": 374779
+    },
+    "data/monetary_conversions.csv": {
+      "sha256": "f91728c3074a19d0725064c3b7c0c2def4ee46670484c045bc3374e00345d7a6",
+      "bytes": 14286
+    },
+    "data/neighbourhood_calculations.csv": {
+      "sha256": "ad74e7b252ace438ad2dae9dd7d996e2a4d34a754972540903122cf3b327dcce",
+      "bytes": 58563
+    },
+    "data/neighbourhood_evidence.json": {
+      "sha256": "0ef6f2f477ce2128b3b42cecc3629d88fba97654e603c60d8d3683a076f0eab3",
+      "bytes": 453636
+    },
+    "data/origin_assignments.csv": {
+      "sha256": "1f0fc1e8f278beca0fe693794ea2a5698fe0d7c16ad79584e62bae7003adb851",
+      "bytes": 61147
+    },
+    "data/population_all_europe_approx.csv": {
+      "sha256": "1adbec215ea7f5866c5e2eea57a8b5c568b17b70273c869bc67fd444d73cedb3",
+      "bytes": 20465
+    },
+    "data/population_calibration.csv": {
+      "sha256": "a18d162b50cbb6d45fbec6bf01e72a3a9f1c3439c4374654589ebcd96965d5b2",
+      "bytes": 53670
+    },
+    "data/population_components.csv": {
+      "sha256": "9ed3df23948b1ed605a6c011e46e07c1e38c6cbc77cd81f93645b4b844f2cebb",
+      "bytes": 55085
+    },
+    "data/population_estimates.csv": {
+      "sha256": "f0a83a8f6d9febc0fc4d661497d6e93178464a2db7a1c8ac23bd593f32c75402",
+      "bytes": 13954
+    },
+    "data/population_foreign_born.csv": {
+      "sha256": "369eb3009630671f6c27eb7cf7ca02bc6a2b1f366d1b56f749cdc44adf60937b",
+      "bytes": 1013364
+    },
+    "data/sources.csv": {
+      "sha256": "9774219c5493256eec1bf60c215d471eb9fd5afce2aad537772a02ff5ce0e852",
+      "bytes": 560835
+    },
+    "docs/ADDITIONAL_PARTICIPATION.md": {
+      "sha256": "a7c654462220f773c0eaf432678758fb443a8930db74f067419ce439886a4c03",
+      "bytes": 2346
+    },
+    "docs/CODEBOOK.md": {
+      "sha256": "9db128f44938aba3063fa7e752025c88b93b5a049ce6e63c4a6f16fe349bb91a",
+      "bytes": 28919
+    },
+    "docs/DEFINITION.md": {
+      "sha256": "271bbcb4ae7c98ba31c3cd684498af0c5928fcdb147e46f2c5e6f98eb9d12d92",
+      "bytes": 16709
+    },
+    "docs/EVIDENCE.md": {
+      "sha256": "d4e616187b92c68326c30f58b39575c5d37baac52b5b75cb344ddeca6df09202",
+      "bytes": 6356
+    },
+    "docs/FIGURES.md": {
+      "sha256": "143c40e29838b66a969d4722a9b43fcb6f0c3c127e27cea101c5375d66430dbc",
+      "bytes": 3042
+    },
+    "docs/METHODS.md": {
+      "sha256": "849dc5dfc601267bc5f92de17d01dd282abb72c257f79ce9aa6cabc5191804c1",
+      "bytes": 11253
+    },
+    "docs/POPULATION_32_COUNTRIES.md": {
+      "sha256": "bd4d7008100d0f542b2a8b79ce7cb342916e7db8ea9ac6cf408fa21655f88196",
+      "bytes": 7653
+    },
+    "docs/VERIFICATION.md": {
+      "sha256": "e07dda7b63c127176f4a768cb1ecf31f1f46f848f88b0fd8fb70ce9f800c722a",
+      "bytes": 1180
+    },
+    "figures/fig1_frequency.png": {
+      "sha256": "2cc8ec20bfd3bf21eee2c8f7522026486ac432b3c019877702983e5526aa3152",
+      "bytes": 291349
+    },
+    "figures/fig1_frequency.svg": {
+      "sha256": "7e119ccfe1b88b081167167eed36bbe90eda2750b73b0d6ecb859c52739b22ee",
+      "bytes": 47980
+    },
+    "figures/fig2_geography.png": {
+      "sha256": "33be56d597808f2be8096225a95b65f116a369f9af7429393865d92ce9664181",
+      "bytes": 265290
+    },
+    "figures/fig2_geography.svg": {
+      "sha256": "b03c09c03cdd91556aad5c99fd4646a025f4b32798d0a5dd637159278c95893b",
+      "bytes": 104605
+    },
+    "figures/fig3_severity_scores.png": {
+      "sha256": "e5a41130fc4fbd4006fc115d62dc159742996472eda5789f8d5dd35120f8ca38",
+      "bytes": 80780
+    },
+    "figures/fig3_severity_scores.svg": {
+      "sha256": "fbd567bd248f7bd055cbeecc16f639d24df086995de5acd7d515e32540c651b6",
+      "bytes": 38976
+    },
+    "figures/fig4_origins_targets.png": {
+      "sha256": "ca6393bc8267006b59a22c65fbeeb834621f3c8666857cc9cb44624a692c3404",
+      "bytes": 177791
+    },
+    "figures/fig4_origins_targets.svg": {
+      "sha256": "488afaa9865476d8bd66fa402763414f0c21554c29b3faa6c48aba5fdeaac889",
+      "bytes": 55347
+    },
+    "figures/fig5_population_comparison.png": {
+      "sha256": "40541c7accdc8e3b9225bd0e8b78cfe38133cc000d06ad6f3cf90f4a45552598",
+      "bytes": 239947
+    },
+    "figures/fig5_population_comparison.svg": {
+      "sha256": "4b426fe35689c7f08218b128cea48fffcc774bfe7409bb0e399c77f6c5f6b49c",
+      "bytes": 67472
+    },
+    "figures/fig6_triggers.png": {
+      "sha256": "008dfb76d3bf8959aa4095b7efe3c256f74797a08b969b1787a3e716f9730d69",
+      "bytes": 174030
+    },
+    "figures/fig6_triggers.svg": {
+      "sha256": "4a01a4d88d8a095039b0899831be2b368bea579057af109cf6f665f4b6cb486c",
+      "bytes": 55830
+    },
+    "reproduce.py": {
+      "sha256": "396e18348f79c52e324edd30d1ad6dac15fa2d26cff9c655c77d2589ca4fab26",
+      "bytes": 37415
+    },
+    "requirements.txt": {
+      "sha256": "1486834be83499f3706d10ba18a640eff1b00c717882c56c4738fe2a85967388",
+      "bytes": 32
+    },
+    "results/annual_counts.csv": {
+      "sha256": "111d4ad718fc56404d5f1081969df7e9bd4486254594228f5f6a797bfa76954b",
+      "bytes": 9361
+    },
+    "results/blocks_11_years.csv": {
+      "sha256": "c110951ed1bcafad068d4107e2b1c12a27be3e0482a19d4148d3cba51e120d1a",
+      "bytes": 2695
+    },
+    "results/main_results.json": {
+      "sha256": "b6bced3dbde960c2b32cd8a8a121ab3fdd651d6b12ce33f69a8a1c6295f38b4f",
+      "bytes": 20463
+    },
+    "results/origin_comparison_1990_2024.csv": {
+      "sha256": "b685c84dd72a57e1d49f3684991ae0aca0890f10e0c51370e4bf43ab5079d055",
+      "bytes": 484
+    },
+    "results/origin_comparison_2020_24.csv": {
+      "sha256": "7690c38e4e678b5db25164e16bb3d0e00502af4e9d5bde62861132beff3ce448",
+      "bytes": 486
+    },
+    "results/origin_comparison_32_countries_1990_2024.csv": {
+      "sha256": "0ae70df429753479a35fc58945e17451482b8b8974b02adda1313be4926e9e3c",
+      "bytes": 493
+    },
+    "results/population_32_country_scenarios.csv": {
+      "sha256": "92cbeca5c269aab1c3e7b46efbecc9fae127f17117f1174d59f8fa6ed2fac9d4",
+      "bytes": 2008
+    },
+    "results/robustness.csv": {
+      "sha256": "629e3733d1ec612d675d58b934a03fd0eeea32b479a6b943c42e9b7f43115615",
+      "bytes": 36970
+    },
+    "results/rolling_five_years.csv": {
+      "sha256": "d24c84398872f41a487099dc56d6685b361def2d185396bb2a3cb7ee37fd90ff",
+      "bytes": 15211
+    },
+    "verify.py": {
+      "sha256": "555eb74dbb3cc52df004650eced3799bd169eb07c09da188283eb32bd788d0fe",
+      "bytes": 3662
+    }
+  },
+  "scope": "Public data, code, documentation and derived outputs. No raw source archive or article draft.",
+  "checksum_note": "SHA256SUMS also covers this manifest; neither checksum list authenticates authorship."
+}

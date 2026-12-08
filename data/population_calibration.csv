@@ -1,0 +1,413 @@
+country,year,origin_code,origin_name,group,foreign_born,descendants,source_url
+SE,2021,AF,Afghanistan,Muslim-majority origin (non-Black),62803,14070.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AF,Afghanistan,Muslim-majority origin (non-Black),67738,17115.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AL,Albanien,Muslim-majority origin (non-Black),8686,2548.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AL,Albanien,Muslim-majority origin (non-Black),10453,3250.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,DZ,Algeriet,Muslim-majority origin (non-Black),3555,3824.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,DZ,Algeriet,Muslim-majority origin (non-Black),3652,3863.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AD,Andorra,Other immigrant origins,5,3.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AD,Andorra,Other immigrant origins,8,3.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AO,Angola,Black,836,780.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AO,Angola,Black,861,809.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AI,Anguilla,Black,0,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AI,Anguilla,Black,0,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AG,Antigua och Barbuda,Black,7,12.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AG,Antigua och Barbuda,Black,5,13.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AR,Argentina,Other immigrant origins,4130,3518.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AR,Argentina,Other immigrant origins,4502,3629.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AM,Armenien,Other immigrant origins,3521,1333.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AM,Armenien,Other immigrant origins,3648,1498.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AU,Australien,Other immigrant origins,5102,3775.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AU,Australien,Other immigrant origins,5359,3973.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AZ,Azerbajdzjan,Muslim-majority origin (non-Black),4067,1348.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AZ,Azerbajdzjan,Muslim-majority origin (non-Black),4311,1520.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BS,Bahamas,Black,37,45.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BS,Bahamas,Black,41,45.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BH,Bahrain,Muslim-majority origin (non-Black),145,55.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BH,Bahrain,Muslim-majority origin (non-Black),150,60.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BD,Bangladesh,Muslim-majority origin (non-Black),12965,5142.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BD,Bangladesh,Muslim-majority origin (non-Black),13987,5796.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BB,Barbados,Black,129,248.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BB,Barbados,Black,130,248.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BY,Belarus,Other immigrant origins,3871,1260.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BY,Belarus,Other immigrant origins,4277,1386.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BE,Belgien,Other immigrant origins,3462,1969.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BE,Belgien,Other immigrant origins,3982,2096.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BZ,Belize,Other immigrant origins,18,10.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BZ,Belize,Other immigrant origins,20,10.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BJ,Benin,Black,124,80.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BJ,Benin,Black,128,83.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BM,Bermuda,Other immigrant origins,32,2.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BM,Bermuda,Other immigrant origins,34,4.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BT,Bhutan,Other immigrant origins,40,17.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BT,Bhutan,Other immigrant origins,40,19.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BO,Bolivia,Other immigrant origins,4694,3389.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BO,Bolivia,Other immigrant origins,4790,3522.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BA,Bosnien och Hercegovina,Muslim-majority origin (non-Black),60194,32733.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BA,Bosnien och Hercegovina,Muslim-majority origin (non-Black),60003,34721.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BW,Botswana,Black,154,60.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BW,Botswana,Black,155,64.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BR,Brasilien,Other immigrant origins,11680,6234.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BR,Brasilien,Other immigrant origins,13305,6794.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,VG,Brittiska Jungfruöarna,Black,2,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,VG,Brittiska Jungfruöarna,Black,3,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BN,Brunei,Muslim-majority origin (non-Black),13,1.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BN,Brunei,Muslim-majority origin (non-Black),14,2.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BG,Bulgarien,Other immigrant origins,10052,3710.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BG,Bulgarien,Other immigrant origins,10741,3968.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BF,Burkina Faso,Black,100,64.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BF,Burkina Faso,Black,109,68.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,BI,Burundi,Black,3666,1766.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,BI,Burundi,Black,3817,1975.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CF,Centralafrikanska republiken,Black,256,63.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CF,Centralafrikanska republiken,Black,278,72.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CL,Chile,Other immigrant origins,27894,28494.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CL,Chile,Other immigrant origins,27756,29027.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CO,Colombia,Other immigrant origins,13411,8195.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CO,Colombia,Other immigrant origins,14055,8848.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CR,Costa Rica,Other immigrant origins,523,366.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CR,Costa Rica,Other immigrant origins,553,384.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CY,Cypern,Other immigrant origins,926,781.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CY,Cypern,Other immigrant origins,1032,807.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,DK,Danmark,Other immigrant origins,38474,62872.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,DK,Danmark,Other immigrant origins,37655,62769.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CD,Demokratiska republiken Kongo,Black,6194,2835.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CD,Demokratiska republiken Kongo,Black,7037,3243.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,DJ,Djibouti,Black,505,302.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,DJ,Djibouti,Black,565,323.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,DM,Dominica,Black,47,83.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,DM,Dominica,Black,48,86.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,DO,Dominikanska republiken,Black,946,717.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,DO,Dominikanska republiken,Black,999,792.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,EC,Ecuador,Other immigrant origins,2727,1952.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,EC,Ecuador,Other immigrant origins,2861,2070.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,EG,Egypten,Muslim-majority origin (non-Black),10268,5193.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,EG,Egypten,Muslim-majority origin (non-Black),10886,5524.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GQ,Ekvatorialguinea,Black,51,29.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GQ,Ekvatorialguinea,Black,59,32.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SV,El Salvador,Other immigrant origins,3353,2645.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SV,El Salvador,Other immigrant origins,3421,2753.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CI,Elfenbenskusten,Black,1176,831.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CI,Elfenbenskusten,Black,1204,889.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ER,Eritrea,Black,48278,16817.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ER,Eritrea,Black,49639,19600.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,EE,Estland,Other immigrant origins,9459,15789.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,EE,Estland,Other immigrant origins,9571,15703.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SZ,Eswatini,Black,40,20.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SZ,Eswatini,Black,41,20.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ET,Etiopien,Black,22672,14337.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ET,Etiopien,Black,23363,15199.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,FJ,Fiji,Other immigrant origins,86,76.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,FJ,Fiji,Other immigrant origins,88,79.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,PH,Filippinerna,Other immigrant origins,16219,10401.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,PH,Filippinerna,Other immigrant origins,17311,11007.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,FI,Finland,Other immigrant origins,136607,249890.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,FI,Finland,Other immigrant origins,129406,248314.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,FR,Frankrike,Other immigrant origins,12618,9489.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,FR,Frankrike,Other immigrant origins,14006,9966.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AE,Förenade Arabemiraten,Muslim-majority origin (non-Black),3781,884.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AE,Förenade Arabemiraten,Muslim-majority origin (non-Black),3882,990.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GB,Förenade kungariket (Storbritannien och Nordirland),Other immigrant origins,31993,26535.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GB,Förenade kungariket (Storbritannien och Nordirland),Other immigrant origins,32916,27542.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,US,Förenta staterna (USA),Other immigrant origins,24173,25338.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,US,Förenta staterna (USA),Other immigrant origins,25379,25722.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GA,Gabon,Black,37,22.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GA,Gabon,Black,39,23.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GM,Gambia,Black,5737,5809.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GM,Gambia,Black,6078,6151.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GE,Georgien,Other immigrant origins,2427,643.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GE,Georgien,Other immigrant origins,2705,724.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GH,Ghana,Black,3699,2245.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GH,Ghana,Black,4081,2443.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GI,Gibraltar,Other immigrant origins,8,1.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GI,Gibraltar,Other immigrant origins,12,2.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GR,Grekland,Other immigrant origins,19931,14154.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GR,Grekland,Other immigrant origins,21237,14489.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GD,Grenada,Black,39,90.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GD,Grenada,Black,42,89.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GT,Guatemala,Other immigrant origins,916,776.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GT,Guatemala,Other immigrant origins,933,814.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GN,Guinea,Black,714,530.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GN,Guinea,Black,753,578.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GW,Guinea-Bissau,Black,158,168.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GW,Guinea-Bissau,Black,182,175.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,GY,Guyana,Other immigrant origins,135,187.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,GY,Guyana,Other immigrant origins,139,194.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,HT,Haiti,Black,156,178.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,HT,Haiti,Black,163,183.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,VA,Heliga stolen (Vatikanen),Other immigrant origins,0,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,VA,Heliga stolen (Vatikanen),Other immigrant origins,0,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,HN,Honduras,Other immigrant origins,461,385.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,HN,Honduras,Other immigrant origins,493,414.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,HK,Hongkong,Other immigrant origins,615,374.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,HK,Hongkong,Other immigrant origins,597,409.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,IN,Indien,Other immigrant origins,47369,15892.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,IN,Indien,Other immigrant origins,58094,17764.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ID,Indonesien,Muslim-majority origin (non-Black),3205,2739.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ID,Indonesien,Muslim-majority origin (non-Black),3354,2850.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,IQ,Irak,Muslim-majority origin (non-Black),146769,78219.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,IQ,Irak,Muslim-majority origin (non-Black),145586,82375.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,IR,Iran,Muslim-majority origin (non-Black),83122,39093.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,IR,Iran,Muslim-majority origin (non-Black),86838,41145.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,IE,Irland,Other immigrant origins,3203,2553.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,IE,Irland,Other immigrant origins,3467,2654.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,IS,Island,Other immigrant origins,5908,4394.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,IS,Island,Other immigrant origins,5967,4519.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,IL,Israel,Other immigrant origins,2820,2873.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,IL,Israel,Other immigrant origins,2915,2980.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,IT,Italien,Other immigrant origins,14786,12081.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,IT,Italien,Other immigrant origins,16397,12454.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,JM,Jamaica,Black,433,523.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,JM,Jamaica,Black,434,543.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,JP,Japan,Other immigrant origins,3797,2794.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,JP,Japan,Other immigrant origins,4011,2938.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,YE,Jemen,Muslim-majority origin (non-Black),3262,977.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,YE,Jemen,Muslim-majority origin (non-Black),3389,993.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,JO,Jordanien,Muslim-majority origin (non-Black),5563,3713.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,JO,Jordanien,Muslim-majority origin (non-Black),5781,3835.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,YU,Jugoslavien,Unallocated,62444,66221.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,YU,Jugoslavien,Unallocated,60636,67510.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,KH,Kambodja,Other immigrant origins,772,486.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,KH,Kambodja,Other immigrant origins,794,504.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CM,Kamerun,Black,2211,1198.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CM,Kamerun,Black,2339,1348.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CA,Kanada,Other immigrant origins,4476,3943.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CA,Kanada,Other immigrant origins,4648,4094.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CV,Kap Verde,Black,421,368.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CV,Kap Verde,Black,436,383.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,KZ,Kazakstan,Muslim-majority origin (non-Black),2659,880.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,KZ,Kazakstan,Muslim-majority origin (non-Black),2857,988.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,KE,Kenya,Black,5268,2647.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,KE,Kenya,Black,5542,2827.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CN,Kina,Other immigrant origins,37172,10317.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CN,Kina,Other immigrant origins,38253,11006.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,KG,Kirgizistan,Muslim-majority origin (non-Black),1431,456.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,KG,Kirgizistan,Muslim-majority origin (non-Black),1532,526.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,KI,Kiribati,Other immigrant origins,6,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,KI,Kiribati,Other immigrant origins,9,1.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,KM,Komorerna,Black,6,6.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,KM,Komorerna,Black,6,6.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CG,Kongo,Black,941,610.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CG,Kongo,Black,1016,661.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,XK,Kosovo,Muslim-majority origin (non-Black),11920,5946.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,XK,Kosovo,Muslim-majority origin (non-Black),12913,7129.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,HR,Kroatien,Other immigrant origins,12559,5788.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,HR,Kroatien,Other immigrant origins,13204,6193.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CU,Kuba,Black,3039,1934.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CU,Kuba,Black,3086,2045.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,KW,Kuwait,Muslim-majority origin (non-Black),3792,1948.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,KW,Kuwait,Muslim-majority origin (non-Black),3756,2014.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LA,Laos,Other immigrant origins,511,387.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LA,Laos,Other immigrant origins,529,402.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LS,Lesotho,Black,75,17.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LS,Lesotho,Black,77,17.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LV,Lettland,Other immigrant origins,9288,4209.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LV,Lettland,Other immigrant origins,11154,4427.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LB,Libanon,Muslim-majority origin (non-Black),29313,31956.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LB,Libanon,Muslim-majority origin (non-Black),29876,32699.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LR,Liberia,Black,1027,1067.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LR,Liberia,Black,1030,1109.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LY,Libyen,Muslim-majority origin (non-Black),3887,2001.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LY,Libyen,Muslim-majority origin (non-Black),3949,2119.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LI,Liechtenstein,Other immigrant origins,7,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LI,Liechtenstein,Other immigrant origins,9,1.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LT,Litauen,Other immigrant origins,16434,3789.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LT,Litauen,Other immigrant origins,17944,4232.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LU,Luxemburg,Other immigrant origins,454,121.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LU,Luxemburg,Other immigrant origins,519,139.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MG,Madagaskar,Black,155,104.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MG,Madagaskar,Black,173,105.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MW,Malawi,Black,141,67.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MW,Malawi,Black,169,71.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MY,Malaysia,Muslim-majority origin (non-Black),1821,1206.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MY,Malaysia,Muslim-majority origin (non-Black),1985,1230.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MV,Maldiverna,Muslim-majority origin (non-Black),27,19.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MV,Maldiverna,Muslim-majority origin (non-Black),33,23.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ML,Mali,Black,239,140.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ML,Mali,Black,246,154.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MT,Malta,Other immigrant origins,264,180.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MT,Malta,Other immigrant origins,316,189.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MA,Marocko,Muslim-majority origin (non-Black),12207,11311.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MA,Marocko,Muslim-majority origin (non-Black),12823,11684.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MH,Marshallöarna,Other immigrant origins,2,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MH,Marshallöarna,Other immigrant origins,2,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MR,Mauretanien,Black,87,70.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MR,Mauretanien,Black,89,69.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MU,Mauritius,Black,213,203.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MU,Mauritius,Black,222,207.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MX,Mexiko,Other immigrant origins,3701,2306.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MX,Mexiko,Other immigrant origins,4155,2477.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,FM,Mikronesien,Other immigrant origins,1,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,FM,Mikronesien,Other immigrant origins,1,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MZ,Moçambique,Black,381,306.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MZ,Moçambique,Black,389,323.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MD,Moldavien,Other immigrant origins,1573,451.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MD,Moldavien,Other immigrant origins,2002,523.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MC,Monaco,Other immigrant origins,51,30.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MC,Monaco,Other immigrant origins,53,31.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MN,Mongoliet,Other immigrant origins,5311,1585.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MN,Mongoliet,Other immigrant origins,5744,1790.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ME,Montenegro,Other immigrant origins,1481,641.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ME,Montenegro,Other immigrant origins,1588,730.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MM,Myanmar,Other immigrant origins,1565,596.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MM,Myanmar,Other immigrant origins,1636,649.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,NA,Namibia,Black,171,94.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,NA,Namibia,Black,186,99.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,NR,Nauru,Other immigrant origins,2,2.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,NR,Nauru,Other immigrant origins,2,2.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,NL,Nederländerna,Other immigrant origins,13523,8544.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,NL,Nederländerna,Other immigrant origins,15772,8983.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,NP,Nepal,Other immigrant origins,1389,459.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,NP,Nepal,Other immigrant origins,1647,542.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,NI,Nicaragua,Other immigrant origins,1168,710.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,NI,Nicaragua,Other immigrant origins,1280,772.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,NE,Niger,Black,101,49.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,NE,Niger,Black,98,49.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,NG,Nigeria,Black,7570,4380.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,NG,Nigeria,Black,8740,4874.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,KP,Nordkorea,Other immigrant origins,70,15.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,KP,Nordkorea,Other immigrant origins,64,17.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,MK,Nordmakedonien,Other immigrant origins,9914,5641.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,MK,Nordmakedonien,Other immigrant origins,11131,6092.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,NO,Norge,Other immigrant origins,40625,73165.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,NO,Norge,Other immigrant origins,39951,72713.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,NZ,Nya Zeeland,Other immigrant origins,1333,1276.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,NZ,Nya Zeeland,Other immigrant origins,1390,1338.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,OM,Oman,Muslim-majority origin (non-Black),102,23.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,OM,Oman,Muslim-majority origin (non-Black),123,26.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,PK,Pakistan,Muslim-majority origin (non-Black),24183,9367.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,PK,Pakistan,Muslim-majority origin (non-Black),28614,10707.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,PW,Palau,Other immigrant origins,5,3.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,PW,Palau,Other immigrant origins,5,3.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,PS,Palestina,Muslim-majority origin (non-Black),8366,3762.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,PS,Palestina,Muslim-majority origin (non-Black),8420,4123.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,PA,Panama,Other immigrant origins,321,305.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,PA,Panama,Other immigrant origins,335,310.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,PG,Papua Nya Guinea,Other immigrant origins,31,30.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,PG,Papua Nya Guinea,Other immigrant origins,34,31.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,PY,Paraguay,Other immigrant origins,222,175.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,PY,Paraguay,Other immigrant origins,236,181.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,PE,Peru,Other immigrant origins,8322,5889.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,PE,Peru,Other immigrant origins,8598,6196.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,PL,Polen,Other immigrant origins,95076,45837.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,PL,Polen,Other immigrant origins,100706,47266.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,PT,Portugal,Other immigrant origins,4478,3602.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,PT,Portugal,Other immigrant origins,5033,3722.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,QA,Qatar,Muslim-majority origin (non-Black),380,86.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,QA,Qatar,Muslim-majority origin (non-Black),406,93.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,RO,Rumänien,Other immigrant origins,33695,11765.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,RO,Rumänien,Other immigrant origins,36738,12607.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,RW,Rwanda,Black,984,405.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,RW,Rwanda,Black,1081,452.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,RU,Ryssland,Other immigrant origins,23455,8797.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,RU,Ryssland,Other immigrant origins,25568,9581.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,KN,Saint Kitts och Nevis,Black,2,1.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,KN,Saint Kitts och Nevis,Black,3,2.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LC,Saint Lucia,Black,44,58.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LC,Saint Lucia,Black,44,61.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,VC,Saint Vincent och Grenadinerna,Black,18,26.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,VC,Saint Vincent och Grenadinerna,Black,18,25.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SB,Salomonöarna,Other immigrant origins,4,6.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SB,Salomonöarna,Other immigrant origins,4,6.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,WS,Samoa,Other immigrant origins,28,45.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,WS,Samoa,Other immigrant origins,31,45.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SM,San Marino,Other immigrant origins,6,1.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SM,San Marino,Other immigrant origins,6,1.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ST,Sao Tomé och Principe,Black,18,13.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ST,Sao Tomé och Principe,Black,18,16.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SA,Saudiarabien,Muslim-majority origin (non-Black),7118,1933.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SA,Saudiarabien,Muslim-majority origin (non-Black),7281,2196.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CH,Schweiz,Other immigrant origins,4445,3681.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CH,Schweiz,Other immigrant origins,4692,3792.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SN,Senegal,Black,1125,854.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SN,Senegal,Black,1203,898.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,RS,Serbien,Other immigrant origins,16719,5985.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,RS,Serbien,Other immigrant origins,17927,6879.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CS,Serbien och Montenegro,Unallocated,5982,4537.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CS,Serbien och Montenegro,Unallocated,5902,4777.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SC,Seychellerna,Black,68,59.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SC,Seychellerna,Black,68,65.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SL,Sierra Leone,Black,975,692.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SL,Sierra Leone,Black,1001,752.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SG,Singapore,Other immigrant origins,1058,481.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SG,Singapore,Other immigrant origins,1146,509.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SK,Slovakien,Other immigrant origins,2195,846.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SK,Slovakien,Other immigrant origins,2315,907.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SI,Slovenien,Other immigrant origins,1451,970.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SI,Slovenien,Other immigrant origins,1525,1014.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SO,Somalia,Black,70087,40679.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SO,Somalia,Black,68290,40309.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SU,Sovjetunionen,Unallocated,5219,7582.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SU,Sovjetunionen,Unallocated,5073,7572.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ES,Spanien,Other immigrant origins,13409,9635.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ES,Spanien,Other immigrant origins,14534,9958.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,LK,Sri Lanka,Other immigrant origins,7942,6861.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,LK,Sri Lanka,Other immigrant origins,10420,7195.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SD,Sudan,Black,7673,2347.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SD,Sudan,Black,8685,2780.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SR,Surinam,Other immigrant origins,57,36.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SR,Surinam,Other immigrant origins,56,38.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ZA,Sydafrika,Black,3976,2147.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ZA,Sydafrika,Black,4458,2299.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,KR,Sydkorea,Other immigrant origins,11795,9942.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,KR,Sydkorea,Other immigrant origins,11985,10295.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SS,Sydsudan,Black,492,31.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SS,Sydsudan,Black,636,51.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,SY,Syrien,Muslim-majority origin (non-Black),196077,51273.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,SY,Syrien,Muslim-majority origin (non-Black),197201,56916.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TJ,Tadzjikistan ,Muslim-majority origin (non-Black),481,178.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TJ,Tadzjikistan ,Muslim-majority origin (non-Black),532,216.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TW,Taiwan,Other immigrant origins,2055,666.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TW,Taiwan,Other immigrant origins,2177,712.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TZ,Tanzania,Black,2265,1759.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TZ,Tanzania,Black,2429,1897.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TD,Tchad,Black,194,77.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TD,Tchad,Black,227,82.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TH,Thailand,Other immigrant origins,45109,20392.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TH,Thailand,Other immigrant origins,45940,21351.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,CZ,Tjeckien,Other immigrant origins,2599,787.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,CZ,Tjeckien,Other immigrant origins,2965,857.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,QT,Tjeckoslovakien,Other immigrant origins,4498,7100.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,QT,Tjeckoslovakien,Other immigrant origins,4235,7053.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TG,Togo,Black,405,372.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TG,Togo,Black,418,394.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TO,Tonga,Other immigrant origins,31,29.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TO,Tonga,Other immigrant origins,38,30.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TT,Trinidad och Tobago,Black,321,452.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TT,Trinidad och Tobago,Black,335,464.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TN,Tunisien,Muslim-majority origin (non-Black),6039,7010.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TN,Tunisien,Muslim-majority origin (non-Black),6392,7270.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TR,Turkiet,Muslim-majority origin (non-Black),54004,50334.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TR,Turkiet,Muslim-majority origin (non-Black),56871,51879.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TM,Turkmenistan,Muslim-majority origin (non-Black),266,106.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TM,Turkmenistan,Muslim-majority origin (non-Black),277,116.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TV,Tuvalu,Other immigrant origins,1,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TV,Tuvalu,Other immigrant origins,1,0.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,DE,Tyskland,Other immigrant origins,52960,61148.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,DE,Tyskland,Other immigrant origins,56969,61932.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,UG,Uganda,Black,5567,3263.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,UG,Uganda,Black,6009,3525.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,UA,Ukraina,Other immigrant origins,12891,3406.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,UA,Ukraina,Other immigrant origins,14297,3885.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,HU,Ungern,Other immigrant origins,16381,15186.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,HU,Ungern,Other immigrant origins,16900,15341.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,UY,Uruguay,Other immigrant origins,2173,2282.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,UY,Uruguay,Other immigrant origins,2175,2312.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,UZ,Uzbekistan,Muslim-majority origin (non-Black),5326,1677.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,UZ,Uzbekistan,Muslim-majority origin (non-Black),6002,1966.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,VU,Vanuatu,Other immigrant origins,2,1.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,VU,Vanuatu,Other immigrant origins,4,1.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,VE,Venezuela,Other immigrant origins,1837,1061.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,VE,Venezuela,Other immigrant origins,2083,1151.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,VN,Vietnam,Other immigrant origins,21528,11159.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,VN,Vietnam,Other immigrant origins,21983,11721.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ZM,Zambia,Black,798,508.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ZM,Zambia,Black,1036,527.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ZW,Zimbabwe,Black,816,491.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ZW,Zimbabwe,Black,851,527.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,AT,Österrike,Other immigrant origins,5617,9564.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,AT,Österrike,Other immigrant origins,5765,9557.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,TL,Östtimor,Other immigrant origins,5,6.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,TL,Östtimor,Other immigrant origins,4,6.0,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2021,ÖOF,okänt födelseland,Unallocated,1495,3391.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2
+SE,2023,ÖOF,okänt födelseland,Unallocated,1331,4071.5,https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/FolkmForUrspCKMv2

@@ -1,0 +1,710 @@
+{
+  "main_series_events": 145,
+  "classification_counts": {
+    "clear": 73,
+    "borderline": 72,
+    "out": 226
+  },
+  "events_by_type": {
+    "immigrant riot": 74,
+    "native riot": 42,
+    "native–immigrant clash": 14,
+    "inter-immigrant clash": 15
+  },
+  "blocks_11": [
+    {
+      "block": "2016-2026",
+      "start": 2016,
+      "end": 2026,
+      "covered_from": 2016,
+      "years_covered": 10.915068493150685,
+      "all": {
+        "events": 54,
+        "per_year": 4.947289156626506,
+        "spread": 79,
+        "crowd": 112,
+        "spread_per_year": 7.237700803212852,
+        "crowd_per_year": 10.261044176706827
+      },
+      "immigrant riot": {
+        "events": 28,
+        "per_year": 2.5652610441767068,
+        "spread": 45,
+        "crowd": 57,
+        "spread_per_year": 4.1227409638554215,
+        "crowd_per_year": 5.222138554216867
+      },
+      "native riot": {
+        "events": 14,
+        "per_year": 1.2826305220883534,
+        "spread": 20,
+        "crowd": 30,
+        "spread_per_year": 1.8323293172690764,
+        "crowd_per_year": 2.7484939759036147
+      },
+      "native–immigrant clash": {
+        "events": 2,
+        "per_year": 0.18323293172690763,
+        "spread": 4,
+        "crowd": 4,
+        "spread_per_year": 0.36646586345381527,
+        "crowd_per_year": 0.36646586345381527
+      },
+      "inter-immigrant clash": {
+        "events": 10,
+        "per_year": 0.9161646586345382,
+        "spread": 10,
+        "crowd": 21,
+        "spread_per_year": 0.9161646586345382,
+        "crowd_per_year": 1.9239457831325302
+      }
+    },
+    {
+      "block": "2005-2015",
+      "start": 2005,
+      "end": 2015,
+      "covered_from": 2005,
+      "years_covered": 11,
+      "all": {
+        "events": 40,
+        "per_year": 3.6363636363636362,
+        "spread": 58,
+        "crowd": 77,
+        "spread_per_year": 5.2727272727272725,
+        "crowd_per_year": 7.0
+      },
+      "immigrant riot": {
+        "events": 22,
+        "per_year": 2.0,
+        "spread": 39,
+        "crowd": 44,
+        "spread_per_year": 3.5454545454545454,
+        "crowd_per_year": 4.0
+      },
+      "native riot": {
+        "events": 9,
+        "per_year": 0.8181818181818182,
+        "spread": 9,
+        "crowd": 16,
+        "spread_per_year": 0.8181818181818182,
+        "crowd_per_year": 1.4545454545454546
+      },
+      "native–immigrant clash": {
+        "events": 5,
+        "per_year": 0.45454545454545453,
+        "spread": 5,
+        "crowd": 10,
+        "spread_per_year": 0.45454545454545453,
+        "crowd_per_year": 0.9090909090909091
+      },
+      "inter-immigrant clash": {
+        "events": 4,
+        "per_year": 0.36363636363636365,
+        "spread": 5,
+        "crowd": 7,
+        "spread_per_year": 0.45454545454545453,
+        "crowd_per_year": 0.6363636363636364
+      }
+    },
+    {
+      "block": "1994-2004",
+      "start": 1994,
+      "end": 2004,
+      "covered_from": 1994,
+      "years_covered": 11,
+      "all": {
+        "events": 15,
+        "per_year": 1.3636363636363635,
+        "spread": 17,
+        "crowd": 31,
+        "spread_per_year": 1.5454545454545454,
+        "crowd_per_year": 2.8181818181818183
+      },
+      "immigrant riot": {
+        "events": 8,
+        "per_year": 0.7272727272727273,
+        "spread": 10,
+        "crowd": 17,
+        "spread_per_year": 0.9090909090909091,
+        "crowd_per_year": 1.5454545454545454
+      },
+      "native riot": {
+        "events": 4,
+        "per_year": 0.36363636363636365,
+        "spread": 4,
+        "crowd": 8,
+        "spread_per_year": 0.36363636363636365,
+        "crowd_per_year": 0.7272727272727273
+      },
+      "native–immigrant clash": {
+        "events": 3,
+        "per_year": 0.2727272727272727,
+        "spread": 3,
+        "crowd": 6,
+        "spread_per_year": 0.2727272727272727,
+        "crowd_per_year": 0.5454545454545454
+      },
+      "inter-immigrant clash": {
+        "events": 0,
+        "per_year": 0.0,
+        "spread": 0,
+        "crowd": 0,
+        "spread_per_year": 0.0,
+        "crowd_per_year": 0.0
+      }
+    },
+    {
+      "block": "1983-1993",
+      "start": 1983,
+      "end": 1993,
+      "covered_from": 1983,
+      "years_covered": 11,
+      "all": {
+        "events": 16,
+        "per_year": 1.4545454545454546,
+        "spread": 17,
+        "crowd": 32,
+        "spread_per_year": 1.5454545454545454,
+        "crowd_per_year": 2.909090909090909
+      },
+      "immigrant riot": {
+        "events": 7,
+        "per_year": 0.6363636363636364,
+        "spread": 8,
+        "crowd": 15,
+        "spread_per_year": 0.7272727272727273,
+        "crowd_per_year": 1.3636363636363635
+      },
+      "native riot": {
+        "events": 8,
+        "per_year": 0.7272727272727273,
+        "spread": 8,
+        "crowd": 15,
+        "spread_per_year": 0.7272727272727273,
+        "crowd_per_year": 1.3636363636363635
+      },
+      "native–immigrant clash": {
+        "events": 1,
+        "per_year": 0.09090909090909091,
+        "spread": 1,
+        "crowd": 2,
+        "spread_per_year": 0.09090909090909091,
+        "crowd_per_year": 0.18181818181818182
+      },
+      "inter-immigrant clash": {
+        "events": 0,
+        "per_year": 0.0,
+        "spread": 0,
+        "crowd": 0,
+        "spread_per_year": 0.0,
+        "crowd_per_year": 0.0
+      }
+    },
+    {
+      "block": "1972-1982",
+      "start": 1972,
+      "end": 1982,
+      "covered_from": 1972,
+      "years_covered": 11,
+      "all": {
+        "events": 13,
+        "per_year": 1.1818181818181819,
+        "spread": 16,
+        "crowd": 28,
+        "spread_per_year": 1.4545454545454546,
+        "crowd_per_year": 2.5454545454545454
+      },
+      "immigrant riot": {
+        "events": 8,
+        "per_year": 0.7272727272727273,
+        "spread": 10,
+        "crowd": 19,
+        "spread_per_year": 0.9090909090909091,
+        "crowd_per_year": 1.7272727272727273
+      },
+      "native riot": {
+        "events": 3,
+        "per_year": 0.2727272727272727,
+        "spread": 3,
+        "crowd": 6,
+        "spread_per_year": 0.2727272727272727,
+        "crowd_per_year": 0.5454545454545454
+      },
+      "native–immigrant clash": {
+        "events": 1,
+        "per_year": 0.09090909090909091,
+        "spread": 1,
+        "crowd": 1,
+        "spread_per_year": 0.09090909090909091,
+        "crowd_per_year": 0.09090909090909091
+      },
+      "inter-immigrant clash": {
+        "events": 1,
+        "per_year": 0.09090909090909091,
+        "spread": 2,
+        "crowd": 2,
+        "spread_per_year": 0.18181818181818182,
+        "crowd_per_year": 0.18181818181818182
+      }
+    },
+    {
+      "block": "1961-1971",
+      "start": 1961,
+      "end": 1971,
+      "covered_from": 1961,
+      "years_covered": 11,
+      "all": {
+        "events": 3,
+        "per_year": 0.2727272727272727,
+        "spread": 4,
+        "crowd": 6,
+        "spread_per_year": 0.36363636363636365,
+        "crowd_per_year": 0.5454545454545454
+      },
+      "immigrant riot": {
+        "events": 0,
+        "per_year": 0.0,
+        "spread": 0,
+        "crowd": 0,
+        "spread_per_year": 0.0,
+        "crowd_per_year": 0.0
+      },
+      "native riot": {
+        "events": 2,
+        "per_year": 0.18181818181818182,
+        "spread": 2,
+        "crowd": 4,
+        "spread_per_year": 0.18181818181818182,
+        "crowd_per_year": 0.36363636363636365
+      },
+      "native–immigrant clash": {
+        "events": 1,
+        "per_year": 0.09090909090909091,
+        "spread": 2,
+        "crowd": 2,
+        "spread_per_year": 0.18181818181818182,
+        "crowd_per_year": 0.18181818181818182
+      },
+      "inter-immigrant clash": {
+        "events": 0,
+        "per_year": 0.0,
+        "spread": 0,
+        "crowd": 0,
+        "spread_per_year": 0.0,
+        "crowd_per_year": 0.0
+      }
+    },
+    {
+      "block": "1950-1960",
+      "start": 1950,
+      "end": 1960,
+      "covered_from": 1950,
+      "years_covered": 11,
+      "all": {
+        "events": 3,
+        "per_year": 0.2727272727272727,
+        "spread": 4,
+        "crowd": 8,
+        "spread_per_year": 0.36363636363636365,
+        "crowd_per_year": 0.7272727272727273
+      },
+      "immigrant riot": {
+        "events": 1,
+        "per_year": 0.09090909090909091,
+        "spread": 1,
+        "crowd": 3,
+        "spread_per_year": 0.09090909090909091,
+        "crowd_per_year": 0.2727272727272727
+      },
+      "native riot": {
+        "events": 1,
+        "per_year": 0.09090909090909091,
+        "spread": 2,
+        "crowd": 2,
+        "spread_per_year": 0.18181818181818182,
+        "crowd_per_year": 0.18181818181818182
+      },
+      "native–immigrant clash": {
+        "events": 1,
+        "per_year": 0.09090909090909091,
+        "spread": 1,
+        "crowd": 3,
+        "spread_per_year": 0.09090909090909091,
+        "crowd_per_year": 0.2727272727272727
+      },
+      "inter-immigrant clash": {
+        "events": 0,
+        "per_year": 0.0,
+        "spread": 0,
+        "crowd": 0,
+        "spread_per_year": 0.0,
+        "crowd_per_year": 0.0
+      }
+    },
+    {
+      "block": "1948-1949",
+      "start": 1939,
+      "end": 1949,
+      "covered_from": 1948,
+      "years_covered": 2,
+      "all": {
+        "events": 1,
+        "per_year": 0.5,
+        "spread": 1,
+        "crowd": 3,
+        "spread_per_year": 0.5,
+        "crowd_per_year": 1.5
+      },
+      "immigrant riot": {
+        "events": 0,
+        "per_year": 0.0,
+        "spread": 0,
+        "crowd": 0,
+        "spread_per_year": 0.0,
+        "crowd_per_year": 0.0
+      },
+      "native riot": {
+        "events": 1,
+        "per_year": 0.5,
+        "spread": 1,
+        "crowd": 3,
+        "spread_per_year": 0.5,
+        "crowd_per_year": 1.5
+      },
+      "native–immigrant clash": {
+        "events": 0,
+        "per_year": 0.0,
+        "spread": 0,
+        "crowd": 0,
+        "spread_per_year": 0.0,
+        "crowd_per_year": 0.0
+      },
+      "inter-immigrant clash": {
+        "events": 0,
+        "per_year": 0.0,
+        "spread": 0,
+        "crowd": 0,
+        "spread_per_year": 0.0,
+        "crowd_per_year": 0.0
+      }
+    }
+  ],
+  "blocks_11_summary": {
+    "frequency": {
+      "latest_block": "2016-2026",
+      "latest_per_year": 4.947289156626506,
+      "previous_block": "2005-2015",
+      "previous_per_year": 3.6363636363636362,
+      "ratio_latest_to_previous": 1.3605045180722892,
+      "highest_earlier_block": "2005-2015",
+      "ratio_latest_to_highest_earlier": 1.3605045180722892,
+      "two_latest_above_all_earlier": true
+    },
+    "spread": {
+      "latest_block": "2016-2026",
+      "latest_per_year": 7.237700803212852,
+      "previous_block": "2005-2015",
+      "previous_per_year": 5.2727272727272725,
+      "ratio_latest_to_previous": 1.3726673937127822,
+      "highest_earlier_block": "2005-2015",
+      "ratio_latest_to_highest_earlier": 1.3726673937127822,
+      "two_latest_above_all_earlier": true
+    },
+    "crowd": {
+      "latest_block": "2016-2026",
+      "latest_per_year": 10.261044176706827,
+      "previous_block": "2005-2015",
+      "previous_per_year": 7.0,
+      "ratio_latest_to_previous": 1.465863453815261,
+      "highest_earlier_block": "2005-2015",
+      "ratio_latest_to_highest_earlier": 1.465863453815261,
+      "two_latest_above_all_earlier": true
+    }
+  },
+  "five_year_windows_robustness_only": {
+    "frequency": {
+      "recent_2020_2024": 30,
+      "previous_peak": 23,
+      "previous_peak_windows": [
+        "2007-2011",
+        "2008-2012"
+      ],
+      "ratio": 1.3043478260869565,
+      "latest_complete_2021_2025": 28
+    },
+    "spread": {
+      "recent_2020_2024": 45,
+      "previous_peak": 31,
+      "previous_peak_windows": [
+        "2007-2011"
+      ],
+      "ratio": 1.4516129032258065,
+      "latest_complete_2021_2025": 45
+    },
+    "crowd": {
+      "recent_2020_2024": 63,
+      "previous_peak": 45,
+      "previous_peak_windows": [
+        "2007-2011"
+      ],
+      "ratio": 1.4,
+      "latest_complete_2021_2025": 60
+    }
+  },
+  "by_type": {
+    "immigrant riot": {
+      "recent_2020_2024": 17,
+      "previous_peak": 13,
+      "previous_peak_windows": [
+        "2007-2011",
+        "2008-2012"
+      ],
+      "ratio": 1.3076923076923077,
+      "latest_complete_2021_2025": 13
+    },
+    "native riot": {
+      "recent_2020_2024": 4,
+      "previous_peak": 9,
+      "previous_peak_windows": [
+        "2014-2018"
+      ],
+      "ratio": 0.4444444444444444,
+      "latest_complete_2021_2025": 8
+    },
+    "native–immigrant clash": {
+      "recent_2020_2024": 1,
+      "previous_peak": 5,
+      "previous_peak_windows": [
+        "2007-2011"
+      ],
+      "ratio": 0.2,
+      "latest_complete_2021_2025": 2
+    },
+    "inter-immigrant clash": {
+      "recent_2020_2024": 8,
+      "previous_peak": 3,
+      "previous_peak_windows": [
+        "2010-2014",
+        "2012-2016",
+        "2013-2017",
+        "2014-2018"
+      ],
+      "ratio": 2.6666666666666665,
+      "latest_complete_2021_2025": 5
+    }
+  },
+  "deaths_inflicted_by_rioters": 17,
+  "combined_coding_envelope_blocks_11": {
+    "frequency": {
+      "latest_range": [
+        26,
+        54
+      ],
+      "previous_range": [
+        17,
+        40
+      ],
+      "ratio_lower": 0.6550577309236948,
+      "ratio_upper": 3.2011871013465627
+    },
+    "spread": {
+      "latest_range": [
+        37,
+        84
+      ],
+      "previous_range": [
+        24,
+        64
+      ],
+      "ratio_lower": 0.5826234626004017,
+      "ratio_upper": 3.5272339357429723
+    },
+    "crowd": {
+      "latest_range": [
+        51,
+        119
+      ],
+      "previous_range": [
+        32,
+        91
+      ],
+      "ratio_lower": 0.5648004104329405,
+      "ratio_upper": 3.7476860567269075
+    }
+  },
+  "combined_coding_envelope_five_year_robustness_only": {
+    "frequency": {
+      "ratio_lower": 0.782608695652174,
+      "ratio_upper": 2.727272727272727
+    },
+    "spread": {
+      "ratio_lower": 0.7222222222222222,
+      "ratio_upper": 3.6153846153846154
+    },
+    "crowd": {
+      "ratio_lower": 0.6730769230769231,
+      "ratio_upper": 3.1904761904761907
+    }
+  },
+  "origin_comparison_1990_2024": {
+    "immigrant_riots": 41,
+    "origin_undetermined": 9,
+    "groups": [
+      {
+        "group": "Muslim-majority origin (non-Black)",
+        "assigned_riots": 28,
+        "share_of_assigned_riots": 0.875,
+        "immigrant_origin_population": 21358565,
+        "population_share": 0.2902649959346665,
+        "population_share_lower": 0.23342214291850144,
+        "population_share_upper": 0.37091581778090194,
+        "rate_vs_other": 57.419253058985596,
+        "rate_vs_other_population_lower": 35.4040858056624,
+        "rate_vs_other_population_upper": 81.9610431371865
+      },
+      {
+        "group": "Black",
+        "assigned_riots": 3,
+        "share_of_assigned_riots": 0.09375,
+        "immigrant_origin_population": 8424676,
+        "population_share": 0.11449217350326066,
+        "population_share_lower": 0.08330920262014824,
+        "population_share_upper": 0.1600864879550806,
+        "rate_vs_other": 15.59694813231371,
+        "rate_vs_other_population_lower": 8.788955899806155,
+        "rate_vs_other_population_upper": 24.60479633600895
+      },
+      {
+        "group": "Other immigrant origins",
+        "assigned_riots": 1,
+        "share_of_assigned_riots": 0.03125,
+        "immigrant_origin_population": 43799745,
+        "population_share": 0.5952428305620728,
+        "population_share_lower": 0.46899769426401755,
+        "population_share_upper": 0.6832686544613503,
+        "rate_vs_other": 1.0,
+        "rate_vs_other_population_lower": 1.0,
+        "rate_vs_other_population_upper": 1.0
+      }
+    ],
+    "muslim_majority_rate_vs_black": {
+      "main": 3.6814415597128622,
+      "population_lower": 2.830112940773512,
+      "population_upper": 4.74132837477827
+    },
+    "missing_origin_bounds": {
+      "Muslim-majority origin (non-Black)": {
+        "share_of_all_riots_lower": 0.6829268292682927,
+        "share_of_all_riots_upper": 0.9024390243902439
+      },
+      "Black": {
+        "share_of_all_riots_lower": 0.07317073170731707,
+        "share_of_all_riots_upper": 0.2926829268292683
+      },
+      "Other immigrant origins": {
+        "share_of_all_riots_lower": 0.024390243902439025,
+        "share_of_all_riots_upper": 0.24390243902439024
+      }
+    }
+  },
+  "origin_comparison_2020_24": {
+    "immigrant_riots": 11,
+    "origin_undetermined": 0,
+    "groups": [
+      {
+        "group": "Muslim-majority origin (non-Black)",
+        "assigned_riots": 9,
+        "share_of_assigned_riots": 0.8181818181818182,
+        "immigrant_origin_population": 21358565,
+        "population_share": 0.2902649959346665,
+        "population_share_lower": 0.23342214291850144,
+        "population_share_upper": 0.37091581778090194,
+        "rate_vs_other": 18.45618848324537,
+        "rate_vs_other_population_lower": 11.379884723248628,
+        "rate_vs_other_population_upper": 26.34462100838137
+      },
+      {
+        "group": "Black",
+        "assigned_riots": 1,
+        "share_of_assigned_riots": 0.09090909090909091,
+        "immigrant_origin_population": 8424676,
+        "population_share": 0.11449217350326066,
+        "population_share_lower": 0.08330920262014824,
+        "population_share_upper": 0.1600864879550806,
+        "rate_vs_other": 5.198982710771237,
+        "rate_vs_other_population_lower": 2.929651966602052,
+        "rate_vs_other_population_upper": 8.20159877866965
+      },
+      {
+        "group": "Other immigrant origins",
+        "assigned_riots": 1,
+        "share_of_assigned_riots": 0.09090909090909091,
+        "immigrant_origin_population": 43799745,
+        "population_share": 0.5952428305620728,
+        "population_share_lower": 0.46899769426401755,
+        "population_share_upper": 0.6832686544613503,
+        "rate_vs_other": 1.0,
+        "rate_vs_other_population_lower": 1.0,
+        "rate_vs_other_population_upper": 1.0
+      }
+    ],
+    "muslim_majority_rate_vs_black": {
+      "main": 3.5499615040088313,
+      "population_lower": 2.7290374786030296,
+      "population_upper": 4.571995218536188
+    }
+  },
+  "origin_comparison_32_countries_1990_2024": {
+    "immigrant_riots": 59,
+    "origin_undetermined": 10,
+    "groups": [
+      {
+        "group": "Muslim-majority origin (non-Black)",
+        "assigned_riots": 42,
+        "share_of_assigned_riots": 0.8571428571428571,
+        "immigrant_origin_population": 30523988,
+        "population_share": 0.2411880504388708,
+        "population_share_lower": 0.23546780174782958,
+        "population_share_upper": 0.26617050601796655,
+        "rate_vs_other": 115.62002350446511,
+        "rate_vs_other_population_lower": 99.41739568370414,
+        "rate_vs_other_population_upper": 119.85735236307514
+      },
+      {
+        "group": "Black",
+        "assigned_riots": 6,
+        "share_of_assigned_riots": 0.12244897959183673,
+        "immigrant_origin_population": 12004617,
+        "population_share": 0.09485556716259697,
+        "population_share_lower": 0.09256678672244838,
+        "population_share_upper": 0.10378238645536834,
+        "rate_vs_other": 41.997938693070665,
+        "rate_vs_other_population_lower": 36.425088825508,
+        "rate_vs_other_population_upper": 43.55549773232631
+      },
+      {
+        "group": "Other immigrant origins",
+        "assigned_riots": 1,
+        "share_of_assigned_riots": 0.02040816326530612,
+        "immigrant_origin_population": 84028194,
+        "population_share": 0.6639563823985323,
+        "population_share_lower": 0.6300471075266652,
+        "population_share_upper": 0.6719654115297221,
+        "rate_vs_other": 1.0,
+        "rate_vs_other_population_lower": 1.0,
+        "rate_vs_other_population_upper": 1.0
+      }
+    ],
+    "muslim_majority_rate_vs_black": {
+      "main": 2.752992815896022,
+      "population_lower": 2.58349029600087,
+      "population_upper": 2.9419540733108205
+    },
+    "note": "Approximate population for 32 host countries (EU27, EFTA4, UK): five national ancestry anchors; 27 countries from birthplace stocks around 2020, scaled with matched Swedish 2021 immigrant-and-child ratios. Population ranges span the seven stated scenarios, not confidence intervals. Riots by immigrants outside these 32 countries in 1990-2024: 0"
+  },
+  "assigned_immigrant_riots_all_years": {
+    "Muslim-majority origin (non-Black)": 45.0,
+    "Black": 13.0,
+    "Other immigrant origins": 3.0
+  }
+}
