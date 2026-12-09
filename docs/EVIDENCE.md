@@ -28,9 +28,9 @@ The separate `composition_support` section of `neighbourhood_evidence.json` supp
 
 ## Death evidence
 
-`data/death_evidence.json` contains 201 analysed event records, including all 145 main-series events and additional analysed excluded candidates. Candidates without a separate death assessment are not assigned an artificial zero record. Each record identifies main-series membership, documented count, attribution alternatives, event endpoint, source URLs and the limits of the search.
+`data/death_evidence.json` contains 211 analysed event records, including all 155 main-series events and additional analysed excluded candidates. Candidates without a separate death assessment are not assigned an artificial zero record. Each record identifies main-series membership, documented count, attribution alternatives, event endpoint, source URLs and the limits of the search.
 
-`data/death_cases.csv` separates included victims, excluded trigger or police deaths, and associated accidents. Included main-series records sum to the adopted 17 deaths. Excluded records may describe several people; their row count is not a fatality total. A missing excluded count is left blank. Case IDs replace name fields. Source URLs are preserved and may contain names. A case without its own citation is marked as relying only on event-level sources.
+`data/death_cases.csv` separates included victims, excluded trigger or police deaths, and associated accidents. Included main-series records sum to the adopted 18 deaths. Excluded records may describe several people; their row count is not a fatality total. A missing excluded count is left blank. Case IDs replace name fields. Source URLs are preserved and may contain names. A case without its own citation is marked as relying only on event-level sources.
 
 The definition includes unintentional fatal acts by rioters and later deaths from riot injuries, while excluding prior triggers, police/security killings and self-immolation. A zero main count means no death was attributed under that definition; it is not proof that no associated death occurred.
 

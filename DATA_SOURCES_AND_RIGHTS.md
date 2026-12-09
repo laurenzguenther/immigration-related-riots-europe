@@ -75,3 +75,7 @@ ONS consumer price index D7BT (Open Government Licence v3.0); INSEE consumer pri
 ## This release
 
 The data, documents, tables and figures created for this project are licensed under CC BY 4.0 (`LICENSE-DATA`) and the code under the MIT licence (`LICENSE-CODE`). These licences cover only the material created for this project, not the third-party sources above.
+
+## ACLED cross-check, 9 December 2026
+
+ACLED historical records supplied candidate leads and identifiers for the event cross-check. This revision contains the author’s episode-level classifications, brief evidence summaries and source links; it does not contain the downloaded ACLED record export or complete news articles. Contemporary reporting and official documents were checked for the inclusion decisions. See `docs/ACLED_ADDITIONS.md` and `data/acled_additions_evidence.json`. No new claim about redistribution rights for the underlying ACLED export is made here.

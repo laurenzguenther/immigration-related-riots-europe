@@ -1,0 +1,827 @@
+{
+  "events": [
+    {
+      "review_id": "ACLED-ADD-01",
+      "title": "Diavata camp clashes, April 2019",
+      "country": "GR",
+      "year": 2019,
+      "violent_dates": [
+        "2019-04-04",
+        "2019-04-05",
+        "2019-04-06"
+      ],
+      "acled_ids": [
+        "GRC647",
+        "GRC641",
+        "GRC642"
+      ],
+      "decision": "supported addition",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "AP distinguishes about 200 people clashing and throwing stones on 4 April from more than 500 attendees.",
+      "severity_evidence": "Separately documented violence on 4, 5 and 6 April.",
+      "composition_evidence": "Migrants already inside Greece, many asylum applicants; not violence before entering Greece.",
+      "original_definition_decision": "include",
+      "primary_origin": "origin undetermined",
+      "uncertainty": "AP Archive event description, not independent viewing of footage. Primary origin deliberately left unassigned; ACLED describes most as Syrian, Iraqi and Afghan.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.youtube.com/watch?v=-MYNnH2v1oI",
+        "https://www.ekathimerini.com/news/239276/police-use-tear-gas-to-push-back-migrants-at-diavata/",
+        "https://www.ekathimerini.com/news/239314/greek-police-migrants-clash-in-third-day-of-protests/"
+      ],
+      "facts": {
+        "violent_count_status": "counted",
+        "violent_low": 200,
+        "violent_high": null,
+        "violent_evidence_text": "AP distinguishes about 200 people clashing and throwing stones on 4 April from more than 500 attendees.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2019-04-04",
+          "2019-04-05",
+          "2019-04-06"
+        ],
+        "days": 3,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "violent_count_precision": "approximate source estimate",
+        "localities": 1
+      },
+      "december_classification": "clear",
+      "december_rule_engine_result": {
+        "event_id": "ACLED-ADD-01",
+        "classification": "clear",
+        "main_series": true,
+        "out_groups": [],
+        "gates_passed": [
+          "three days"
+        ],
+        "reason": "passes every rule on documented facts; Stage 2 via three days",
+        "borderline_reasons": []
+      },
+      "event_id": "ACLED-GR-2019-01",
+      "audit_id": "ACLED-ADD-01",
+      "score_evidence": "About 200 explicitly violent participants; later attendance does not establish thousands of violent participants.",
+      "score_alternatives": {
+        "crowd": [
+          2,
+          2,
+          2
+        ],
+        "spread": [
+          1,
+          1,
+          1
+        ]
+      },
+      "source_screen_facts": {
+        "violent_low": 200,
+        "violent_count_precision": "approximate source estimate",
+        "localities": 1
+      }
+    },
+    {
+      "review_id": "ACLED-ADD-02",
+      "title": "Val-de-Reuil Kurdish–African clashes and linked reprisals, September 2021",
+      "country": "FR",
+      "year": 2021,
+      "violent_dates": [
+        "2021-09-05",
+        "2021-09-06",
+        "2021-09-11"
+      ],
+      "acled_ids": [
+        "FRA11419",
+        "FRA11649"
+      ],
+      "decision": "supported addition",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "Municipal and police-sourced reporting describes about 100 people actually fighting on 5 September.",
+      "severity_evidence": "Fighting on 5 and 6 September; linked forced entry and assault at the town hall on 11 September. Largest gap five days.",
+      "composition_evidence": "Local Kurdish and African communities; subsequent African diaspora mobilisation explicitly demanded release of men arrested in the original clash.",
+      "original_definition_decision": "include",
+      "primary_origin": "",
+      "uncertainty": "The official decree describes about 20 entering forcibly on 11 September, not 50. The event baseline is supplied by 5 September. ACLED dates another component to 7 September; do not treat it as an additional day without resolving its date. No largest origin group established.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.valdereuil.fr/actualites/incident-entre-deux-familles-a-val-de-reuil",
+        "https://www.marianne.net/societe/police-et-justice/dans-leure-une-rixe-entre-deux-communautes-oppose-une-centaine-de-personnes",
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044125949"
+      ],
+      "facts": {
+        "violent_count_status": "counted",
+        "violent_low": 100,
+        "violent_high": null,
+        "violent_evidence_text": "Municipal and police-sourced reporting describes about 100 people actually fighting on 5 September.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2021-09-05",
+          "2021-09-06",
+          "2021-09-11"
+        ],
+        "days": 3,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "violent_count_precision": "approximate source estimate",
+        "localities": 1,
+        "uncertain_dates": [
+          "2021-09-07"
+        ]
+      },
+      "december_classification": "clear",
+      "december_rule_engine_result": {
+        "event_id": "ACLED-ADD-02",
+        "classification": "clear",
+        "main_series": true,
+        "out_groups": [],
+        "gates_passed": [
+          "three days"
+        ],
+        "reason": "passes every rule on documented facts; Stage 2 via three days",
+        "borderline_reasons": []
+      },
+      "event_id": "ACLED-FR-2021-02",
+      "audit_id": "ACLED-ADD-02",
+      "score_evidence": "About 100 actual participants: hundreds centrally, dozens retained for the approximate boundary.",
+      "score_alternatives": {
+        "crowd": [
+          2,
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          1,
+          1
+        ]
+      },
+      "source_screen_facts": {
+        "violent_low": 100,
+        "violent_count_precision": "approximate source estimate",
+        "localities": 1,
+        "uncertain_dates": [
+          "2021-09-07"
+        ]
+      }
+    },
+    {
+      "review_id": "ACLED-ADD-03",
+      "title": "Belgian Turkish–Kurdish wave, March 2024",
+      "country": "BE",
+      "year": 2024,
+      "violent_dates": [
+        "2024-03-24",
+        "2024-03-25"
+      ],
+      "acled_ids": [
+        "BEL3286",
+        "BEL3287",
+        "BEL3271",
+        "BEL3289"
+      ],
+      "decision": "supported addition",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "Contemporary reporting and BEL3287 describe hundreds involved in the Heusden-Zolder clashes.",
+      "severity_evidence": "Linked violence in Heusden-Zolder, Houthalen-Helchteren and Ixelles: three distinct municipalities.",
+      "composition_evidence": "Explicit descriptions of Turkish and Kurdish communities in Belgium. Visiting participants are mentioned but no visiting majority is established.",
+      "original_definition_decision": "include",
+      "primary_origin": "",
+      "uncertainty": "24–25 March is the verified qualifying core, not a claim that the wave ended on 25 March. Cheratte has a 25/26 March conflict; Ghent attacks are reported on the night of 26–27 March. These later components are retained for endpoint reconciliation but are not needed to pass the locality gate. Earlier peaceful Newroz attendance elsewhere is not used.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.nieuwsblad.be/regio/limburg/heusden-zolder/zes-gewonden-na-rellen-tussen-koerdische-en-turkse-gemeenschap-in-heusden-zolder-een-persoon-opgepakt/55205390.html",
+        "https://www.belganewsagency.eu/six-injured-in-turkish-kurdish-riots-in-limburg",
+        "https://www.brusselstimes.com/brussels/980704/kurdish-demonstration-on-luxembourg-square-ends-in-fighting",
+        "https://www.lemonde.fr/international/article/2024/03/29/en-belgique-les-incidents-se-multiplient-entre-turcs-et-kurdes_6224949_3210.html"
+      ],
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Contemporary reporting and BEL3287 describe hundreds involved in the Heusden-Zolder clashes.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2024-03-24",
+          "2024-03-25"
+        ],
+        "days": 2,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "violent_qualitative_pass": true,
+        "violent_qualitative_floor": 200,
+        "violent_wording_verification": "hundreds in clashes; qualitative floor for sensitivity only",
+        "localities": 3,
+        "uncertain_dates": [
+          "2024-03-26",
+          "2024-03-27"
+        ],
+        "violent_qualitative_basis": "wording"
+      },
+      "december_classification": "clear",
+      "december_rule_engine_result": {
+        "event_id": "ACLED-ADD-03",
+        "classification": "clear",
+        "main_series": true,
+        "out_groups": [],
+        "gates_passed": [
+          "three localities"
+        ],
+        "reason": "passes every rule on documented facts; Stage 2 via three localities",
+        "borderline_reasons": []
+      },
+      "event_id": "ACLED-BE-2024-03",
+      "audit_id": "ACLED-ADD-03",
+      "score_evidence": "Hundreds explicitly in the confrontation; three verified municipalities. Later Cheratte/Ghent do not change the 2–5 locality band.",
+      "score_alternatives": {
+        "crowd": [
+          2,
+          2,
+          2
+        ],
+        "spread": [
+          2,
+          2,
+          2
+        ]
+      },
+      "source_screen_facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_qualitative_pass": true,
+        "violent_qualitative_floor": 200,
+        "violent_wording_verification": "hundreds in clashes; qualitative floor for sensitivity only",
+        "localities": 3,
+        "uncertain_dates": [
+          "2024-03-26",
+          "2024-03-27"
+        ]
+      }
+    },
+    {
+      "review_id": "ACLED-ADD-04",
+      "title": "Copenhagen Eritrean clashes, September 2022",
+      "country": "DK",
+      "year": 2022,
+      "violent_dates": [
+        "2022-09-02"
+      ],
+      "acled_ids": [
+        "DNK1692"
+      ],
+      "decision": "borderline addition",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "Fighting, attempted attacks on attendees and stones thrown at police; actual violent participants uncounted.",
+      "severity_evidence": "166 detentions confirmed by a police-source account; six serious cases overlap with that total.",
+      "composition_evidence": "Opposing Eritrean diaspora groups; residence not individually measured.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "Black",
+      "uncertainty": "Neither the 166 detainees nor peaceful demonstrators provide a violent headcount. Current borderline rule used; original baseline not independently demonstrated. Adopt immigrant riot because opposition activists attacking police are established, whereas reciprocal violence by festival attendees is not independently established. Inter-immigrant clash remains a direction alternative. Denmark is outside the five-country origin panel.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://presse-fotos.dk/post/166-tilbageholdt-efter-politiaktion-paa-gammel-koege-landevej-seks-er-i-grundlovsforhoer/"
+      ],
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Fighting, attempted attacks on attendees and stones thrown at police; actual violent participants uncounted.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2022-09-02"
+        ],
+        "days": 1,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "arrests": 166,
+        "localities": 1
+      },
+      "december_classification": "borderline",
+      "december_rule_engine_result": {
+        "event_id": "ACLED-ADD-04",
+        "classification": "borderline",
+        "main_series": true,
+        "out_groups": [],
+        "gates_passed": [
+          "arrests"
+        ],
+        "reason": "main series, borderline: violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Fighting, attempted attacks on attendees and stones thrown at police; actual violent participants uncounted.",
+        "borderline_reasons": [
+          "violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Fighting, attempted attacks on attendees and stones thrown at police; actual violent participants uncounted."
+        ]
+      },
+      "event_id": "ACLED-DK-2022-04",
+      "audit_id": "ACLED-ADD-04",
+      "score_evidence": "Uncounted violent group: conservative dozens central score, hundreds as an ordinal alternative; 166 detentions are not a headcount.",
+      "score_alternatives": {
+        "crowd": [
+          1,
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          1,
+          1
+        ]
+      },
+      "source_screen_facts": {
+        "arrests": 166,
+        "localities": 1
+      }
+    },
+    {
+      "review_id": "ACLED-ADD-05",
+      "title": "Copenhagen Eritrean festival clashes, September 2023",
+      "country": "DK",
+      "year": 2023,
+      "violent_dates": [
+        "2023-09-09"
+      ],
+      "acled_ids": [
+        "DNK2137"
+      ],
+      "decision": "borderline addition",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "Opponents attempted entry to an Eritrean festival and some threw stones at police; violent participants uncounted.",
+      "severity_evidence": "Next-day Ritzau reporting gives 67 arrests, superseding ACLED early count of 55.",
+      "composition_evidence": "Conflict within the Eritrean community explicitly identified in police-based reporting.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "A weak eyewitness estimate of 100–130 arrivals is not a violent count; its Somali label conflicts with police-based Eritrean identification.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://presse-fotos.dk/post/politi-loeslader-alle-anholdte-efter-sammenstoed-ved-eritreisk-fest/"
+      ],
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Opponents attempted entry to an Eritrean festival and some threw stones at police; violent participants uncounted.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2023-09-09"
+        ],
+        "days": 1,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "arrests": 67,
+        "localities": 1
+      },
+      "december_classification": "borderline",
+      "december_rule_engine_result": {
+        "event_id": "ACLED-ADD-05",
+        "classification": "borderline",
+        "main_series": true,
+        "out_groups": [],
+        "gates_passed": [
+          "arrests"
+        ],
+        "reason": "main series, borderline: violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Opponents attempted entry to an Eritrean festival and some threw stones at police; violent participants uncounted.",
+        "borderline_reasons": [
+          "violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Opponents attempted entry to an Eritrean festival and some threw stones at police; violent participants uncounted."
+        ]
+      },
+      "event_id": "ACLED-DK-2023-05",
+      "audit_id": "ACLED-ADD-05",
+      "score_evidence": "Uncounted violent group: conservative dozens central score, hundreds as an ordinal alternative; 67 arrests are not a headcount.",
+      "score_alternatives": {
+        "crowd": [
+          1,
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          1,
+          1
+        ]
+      },
+      "source_screen_facts": {
+        "arrests": 67,
+        "localities": 1
+      }
+    },
+    {
+      "review_id": "ACLED-ADD-06",
+      "title": "Husby Eritrean clashes, September 2022",
+      "country": "SE",
+      "year": 2022,
+      "violent_dates": [
+        "2022-09-17"
+      ],
+      "acled_ids": [
+        "SWE3029"
+      ],
+      "decision": "borderline addition",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "Large fight between two Eritrean groups; actual violent count unmeasured.",
+      "severity_evidence": "SVT police-based report gives 105 detained/removed; criminal arrests are an overlapping subset.",
+      "composition_evidence": "Two Eritrean groups living in Sweden, explicitly described in ACLED and corroborating Swedish reporting.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Use 105 rather than ACLED 150. Five versus six criminal arrests vary by report/time. Do not equate any detention figure with violent participants. Like existing EU-210 (Stockholm 2023), an inter-immigrant clash is excluded from the current origin-comparison numerator.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/stockholm/ett-50-tal-personer-omhandertagna-efter-brak-i-husby",
+        "https://www.sverigesradio.se/artikel/storbrak-mellan-tva-eritreanska-grupper-i-stockholm"
+      ],
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Large fight between two Eritrean groups; actual violent count unmeasured.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2022-09-17"
+        ],
+        "days": 1,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "arrests": 105,
+        "localities": 1
+      },
+      "december_classification": "borderline",
+      "december_rule_engine_result": {
+        "event_id": "ACLED-ADD-06",
+        "classification": "borderline",
+        "main_series": true,
+        "out_groups": [],
+        "gates_passed": [
+          "arrests"
+        ],
+        "reason": "main series, borderline: violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Large fight between two Eritrean groups; actual violent count unmeasured.",
+        "borderline_reasons": [
+          "violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Large fight between two Eritrean groups; actual violent count unmeasured."
+        ]
+      },
+      "event_id": "ACLED-SE-2022-06",
+      "audit_id": "ACLED-ADD-06",
+      "score_evidence": "Uncounted violent group: conservative dozens central score, hundreds as an ordinal alternative; 105 detentions are not a headcount.",
+      "score_alternatives": {
+        "crowd": [
+          1,
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          1,
+          1
+        ]
+      },
+      "source_screen_facts": {
+        "arrests": 105,
+        "localities": 1
+      }
+    },
+    {
+      "review_id": "ACLED-ADD-07",
+      "title": "Paris Kurdish protest clashes, December 2022",
+      "country": "FR",
+      "year": 2022,
+      "violent_dates": [
+        "2022-12-23",
+        "2022-12-24"
+      ],
+      "acled_ids": [
+        "FRA20899",
+        "FRA20900"
+      ],
+      "decision": "borderline addition",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "Eyewitness reporting describes several dozen violent participants, including Kurdish/PKK participants; not a measured minimum of 50.",
+      "severity_evidence": "Several thousand assembled at the demonstration where clashes occurred on 24 December.",
+      "composition_evidence": "Best estimate predominantly Kurdish violent core, with possible other rioters explicitly retained as an alternative.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "Muslim-majority origin (non-Black)",
+      "uncertainty": "Three shooting deaths triggered the riot; zero added riot-inflicted deaths. Thousands is qualitative attendance, not ACLED exact 5,000 independently established. Primary origin is a medium-confidence press-based estimate conditional on the majority inference; an unassigned-origin sensitivity is retained.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.leparisien.fr/paris-75/attaque-a-paris-dans-le-quartier-republique-du-calme-a-la-violence-pendant-lhommage-aux-victimes-kurdes-24-12-2022-ULYHBXQRFRFZ5CEBGEVXYFEMJY.php",
+        "https://www.tf1info.fr/justice-faits-divers/en-images-fusillade-a-paris-voitures-renversees-poubelles-incendiees-des-tensions-en-marge-du-rassemblement-kurde-2242965.html",
+        "https://www.mediapart.fr/journal/une/241222"
+      ],
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Eyewitness reporting describes several dozen violent participants, including Kurdish/PKK participants; not a measured minimum of 50.",
+        "composition": {
+          "basis": "borderline",
+          "reason": "Kurdish majority inferred from eyewitness descriptions, not participant counts"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2022-12-23",
+          "2022-12-24"
+        ],
+        "days": 2,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "localities": 2,
+        "crowd_total": 2000,
+        "crowd_total_precision": "qualitative lower bound from several thousand, not a measured count"
+      },
+      "december_classification": "borderline",
+      "december_rule_engine_result": {
+        "event_id": "ACLED-ADD-07",
+        "classification": "borderline",
+        "main_series": true,
+        "out_groups": [],
+        "gates_passed": [
+          "1,000 crowd"
+        ],
+        "reason": "main series, borderline: Kurdish majority inferred from eyewitness descriptions, not participant counts; violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Eyewitness reporting describes several dozen violent participants, including Kurdish/PKK participants; not a measured minimum of 50.",
+        "borderline_reasons": [
+          "Kurdish majority inferred from eyewitness descriptions, not participant counts",
+          "violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Eyewitness reporting describes several dozen violent participants, including Kurdish/PKK participants; not a measured minimum of 50."
+        ]
+      },
+      "event_id": "ACLED-FR-2022-07",
+      "audit_id": "ACLED-ADD-07",
+      "score_evidence": "Several dozen explicitly violent participants. Violence in Paris 10th and 11th arrondissements, including vehicles attacked near Cirque d’Hiver (11th).",
+      "score_alternatives": {
+        "crowd": [
+          1,
+          1,
+          1
+        ],
+        "spread": [
+          2,
+          2,
+          2
+        ]
+      },
+      "source_screen_facts": {
+        "localities": 1,
+        "crowd_total": 2000,
+        "crowd_total_precision": "qualitative lower bound from several thousand, not a measured count",
+        "composition": {
+          "basis": "borderline",
+          "reason": "Kurdish majority inferred from eyewitness descriptions, not participant counts"
+        }
+      }
+    },
+    {
+      "review_id": "ACLED-ADD-08",
+      "title": "London Unite the Kingdom march violence, September 2025",
+      "country": "UK",
+      "year": 2025,
+      "violent_dates": [
+        "2025-09-13"
+      ],
+      "acled_ids": [
+        "GBR9029"
+      ],
+      "decision": "borderline addition",
+      "direction": "native riot",
+      "violent_crowd_evidence": "Attacks on police by part of the anti-immigration march; violent participants uncounted.",
+      "severity_evidence": "Over 100,000 attended the march within which the clashes occurred.",
+      "composition_evidence": "Explicit anti-immigration mobilisation; violence by that side documented.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "100 riot police are not 100 rioters. Police later report 23 arrests (22 march, one counterprotest), versus contemporary 25. Neither injuries nor arrest appeals measure violent participants.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://timesofmalta.com/article/police-london-arrest-protesters-clashes-large-farright-rally.1116191",
+        "https://www.met.police.uk/foi-ai/metropolitan-police/disclosure-2025/september-2025/arrests-unite-the-kingdom-march/",
+        "https://www.met.police.uk/foi-ai/metropolitan-police/disclosure-2025/october-2025/unite-kingdom-rally-arrests-offences-demographics-officer-injuries/"
+      ],
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Attacks on police by part of the anti-immigration march; violent participants uncounted.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2025-09-13"
+        ],
+        "days": 1,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "localities": 1,
+        "crowd_total": 100000,
+        "crowd_total_precision": "reported lower bound; over 100,000",
+        "arrests": 22
+      },
+      "december_classification": "borderline",
+      "december_rule_engine_result": {
+        "event_id": "ACLED-ADD-08",
+        "classification": "borderline",
+        "main_series": true,
+        "out_groups": [],
+        "gates_passed": [
+          "1,000 crowd"
+        ],
+        "reason": "main series, borderline: violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Attacks on police by part of the anti-immigration march; violent participants uncounted.",
+        "borderline_reasons": [
+          "violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Attacks on police by part of the anti-immigration march; violent participants uncounted."
+        ]
+      },
+      "event_id": "ACLED-UK-2025-08",
+      "audit_id": "ACLED-ADD-08",
+      "score_evidence": "Uncounted violent subgroup: conservative dozens central score, hundreds as an ordinal alternative. The march attendance above 100,000 supplies no violent-crowd score.",
+      "score_alternatives": {
+        "crowd": [
+          1,
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          1,
+          1
+        ]
+      },
+      "source_screen_facts": {
+        "localities": 1,
+        "crowd_total": 100000,
+        "crowd_total_precision": "reported lower bound; over 100,000",
+        "arrests": 22
+      }
+    },
+    {
+      "review_id": "ACLED-ADD-09",
+      "title": "Moria–Mytilene Afghan protest clashes, February 2020",
+      "country": "GR",
+      "year": 2020,
+      "violent_dates": [
+        "2020-02-03"
+      ],
+      "acled_ids": [
+        "GRC1530",
+        "GRC1533"
+      ],
+      "decision": "borderline addition",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "ACLED describes 500–1,000 breakaway rioters; contemporaneous reporting confirms substantial clashes, fires and attempts to break a police cordon but does not independently separate all violent participants from the crowd.",
+      "severity_evidence": "Approximately 2,000 at the confronted protest on 3 February, rather than total camp population.",
+      "composition_evidence": "Protest explicitly described as Afghan asylum seekers/migrants.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "Muslim-majority origin (non-Black)",
+      "uncertainty": "Do not copy the ACLED 500–1,000 description as a newly independently verified range. ACLED describes clashes on 4 February, but separately checked reporting establishes continuing protest rather than another violent day: retain 4 February as uncertain. Distinct from the September 2020 Moria wave and late-February island residents’ anti-camp wave.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.ekathimerini.com/news/249126/migrants-clash-with-police-at-protest-rally-on-lesvos/",
+        "https://www.ekathimerini.com/news/249223/new-request-for-state-of-emergency-on-lesvos-chios-samos/",
+        "https://greekreporter.com/2020/02/04/greeces-lesvos-island-in-turmoil-as-migrants-demonstrate-for-second-day/"
+      ],
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "ACLED describes 500–1,000 breakaway rioters; contemporaneous reporting confirms substantial clashes, fires and attempts to break a police cordon but does not independently separate all violent participants from the crowd.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2020-02-03"
+        ],
+        "days": 1,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "localities": 1,
+        "crowd_total": 2000,
+        "crowd_total_precision": "approximate source estimate",
+        "uncertain_dates": [
+          "2020-02-04"
+        ]
+      },
+      "december_classification": "borderline",
+      "december_rule_engine_result": {
+        "event_id": "ACLED-ADD-09",
+        "classification": "borderline",
+        "main_series": true,
+        "out_groups": [],
+        "gates_passed": [
+          "1,000 crowd"
+        ],
+        "reason": "main series, borderline: violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: ACLED describes 500–1,000 breakaway rioters; contemporaneous reporting confirms substantial clashes, fires and attempts to break a police cordon but does not independently separate all violent participants from the crowd.",
+        "borderline_reasons": [
+          "violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: ACLED describes 500–1,000 breakaway rioters; contemporaneous reporting confirms substantial clashes, fires and attempts to break a police cordon but does not independently separate all violent participants from the crowd."
+        ]
+      },
+      "event_id": "ACLED-GR-2020-09",
+      "audit_id": "ACLED-ADD-09",
+      "score_evidence": "Violent subset of substantial confronted crowd uncounted. Conservative dozens central score; hundreds alternative retains ACLED qualitative account without adopting 500–1,000 as verified violent participants.",
+      "score_alternatives": {
+        "crowd": [
+          1,
+          1,
+          2
+        ],
+        "spread": [
+          1,
+          1,
+          1
+        ]
+      },
+      "source_screen_facts": {
+        "localities": 1,
+        "crowd_total": 2000,
+        "crowd_total_precision": "approximate source estimate",
+        "uncertain_dates": [
+          "2020-02-04"
+        ]
+      }
+    },
+    {
+      "review_id": "ACLED-ADD-10",
+      "title": "Malakasa Afghan–Syrian fatal clash, September 2018",
+      "country": "GR",
+      "year": 2018,
+      "violent_dates": [
+        "2018-09-29"
+      ],
+      "acled_ids": [
+        "GRC232",
+        "GRC233"
+      ],
+      "decision": "borderline addition",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "Dozens of Afghans and Syrians fought; a precise minimum of 50 is not shown.",
+      "severity_evidence": "One Syrian man killed during the crowd clash, documented in reporting based on video and judicial material.",
+      "composition_evidence": "Refugee residents of the Greek camp, Afghan and Syrian groups.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "GRC232 and GRC233 describe the same episode with different geography: merge once. Detentions in subsequent travel checks cannot be used to manufacture a violent crowd count. The death gate suffices. Adds one riot-inflicted death if adopted.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.ekathimerini.com/news/233220/video-sheds-light-on-fatal-brawl-at-camp-for-migrants/",
+        "https://www.ekathimerini.com/news/233160/police-arrest-40-afghans-over-fatal-attack-on-syrian-man-at-camp/"
+      ],
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Dozens of Afghans and Syrians fought; a precise minimum of 50 is not shown.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2018-09-29"
+        ],
+        "days": 1,
+        "deaths_any": 1,
+        "deaths_rioters": 1,
+        "localities": 1
+      },
+      "december_classification": "borderline",
+      "december_rule_engine_result": {
+        "event_id": "ACLED-ADD-10",
+        "classification": "borderline",
+        "main_series": true,
+        "out_groups": [],
+        "gates_passed": [
+          "death"
+        ],
+        "reason": "main series, borderline: violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Dozens of Afghans and Syrians fought; a precise minimum of 50 is not shown.",
+        "borderline_reasons": [
+          "violent crowd uncounted and the qualitative evidence does not clearly establish more than 50: Dozens of Afghans and Syrians fought; a precise minimum of 50 is not shown."
+        ]
+      },
+      "event_id": "ACLED-GR-2018-10",
+      "audit_id": "ACLED-ADD-10",
+      "score_evidence": "Source describes dozens fighting; no documented hundreds alternative.",
+      "score_alternatives": {
+        "crowd": [
+          1,
+          1,
+          1
+        ],
+        "spread": [
+          1,
+          1,
+          1
+        ]
+      },
+      "source_screen_facts": {
+        "localities": 1,
+        "deaths_any": 1,
+        "deaths_rioters": 1
+      }
+    }
+  ],
+  "note": "Reviewed coding, not a redistribution of the ACLED event export. Unknown violent counts are not replaced with attendance or detentions."
+}

@@ -1,0 +1,86 @@
+{
+  "rule": "Best-supported principal target assignment for six mixed-target events. These are episode assignments, not victim headcounts. Unassigned includes four events without an applicable immigrant target origin. Original broad descriptions remain in events.csv.",
+  "overrides": {
+    "EU-006": {
+      "group": "Black origin regions",
+      "confidence": "medium-low",
+      "reason": "Contemporary mayor's account focuses on the West Indian community; the museum also documents Indian victims. Principal target judgment, not exclusive targeting.",
+      "sources": [
+        "https://www.macearchive.org/films/midlands-news-02081962-mayor-dudley-recent-race-riots",
+        "https://bclm.com/our-museum/blog/understanding-dudley-s-race-riots-pt1-what-happened/"
+      ]
+    },
+    "EU-124": {
+      "group": "Muslim-associated origin regions",
+      "confidence": "low",
+      "reason": "Best estimate from Afghan, Pakistani, Bangladeshi and Arab targets in the wider attack context. HRW also identifies Black targets and establishes no numerical predominance. Black is a plausible alternative. This is an analyst judgment, not a reported majority.",
+      "sources": [
+        "https://www.hrw.org/report/2012/07/10/hate-streets/xenophobic-violence-greece"
+      ]
+    },
+    "EU-212": {
+      "group": "Muslim-associated origin regions",
+      "confidence": "low",
+      "reason": "Best estimate from Egyptian and Bangladeshi minors highlighted in the AP account. A university study's indexed passage reports 36 minors among 66 residents; its PDF could not be downloaded (403), and these numbers are not verified ethnic headcounts. Sky identifies Ethiopian and Malian adults. Black is a plausible alternative. Bangladesh belongs in the current Muslim-majority-country definition although the older narrow geographic definition excluded it.",
+      "sources": [
+        "https://www.theguardian.com/world/2014/nov/13/riot-police-violence-refugees-rome",
+        "https://tg24.sky.it/cronaca/2014/11/22/tor_sapienza_centro_richiedenti_asilo_immigrati",
+        "https://iris.uniroma1.it/retrieve/e3835316-d3fe-15e8-e053-a505fe0a3de9/La%20citta%20inquieta.pdf"
+      ]
+    },
+    "EU-071": {
+      "group": "Muslim-associated origin regions",
+      "confidence": "low",
+      "reason": "The existing record identifies Afghan targets among a broader unranked target set. Principal immigrant target is inferred from documented attacks and mobilisation. Police, counterdemonstrators and property were also attacked.",
+      "sources": [
+        "https://verfassungsschutzberichte.de/pdfs/vsbericht-2018.pdf",
+        "https://amp.dw.com/en/chemnitz-police-order-far-right-protesters-to-go-home/a-45321300"
+      ]
+    },
+    "EU-032": {
+      "group": "Muslim-associated origin regions",
+      "confidence": "medium-low",
+      "reason": "Principal target inferred from anti-Muslim mobilisation and attacks on mosques and asylum accommodation documented by the parliamentary inquiry. Black and Romanian targets were also present.",
+      "sources": [
+        "https://publications.parliament.uk/pa/cm5901/cmselect/cmhaff/381/report.html"
+      ]
+    },
+    "EU-129": {
+      "group": "Muslim-associated origin regions",
+      "confidence": "low; population proxy",
+      "reason": "The mobilisation opposed replacement asylum facilities. Contemporary island population reporting puts Afghan and Syrian nationals at about two-thirds. Proxy for the intended asylum population; the direct physical targets were police and infrastructure. This is not a verified list of future residents.",
+      "sources": [
+        "https://www.aljazeera.com/news/2020/2/25/scuffles-break-out-over-migrant-camps-on-greek-islands",
+        "https://greekcitytimes.com/2020/02/19/the-migration-crisis-weekly-snapshot-10-16-february-2020/"
+      ]
+    }
+  },
+  "uncertainty_checks": {
+    "best_estimate": [
+      17,
+      5,
+      17,
+      4
+    ],
+    "all_six_judgments_unassigned": [
+      12,
+      4,
+      23,
+      4
+    ],
+    "athens_and_rome_assigned_black": [
+      15,
+      7,
+      17,
+      4
+    ],
+    "row_order": [
+      "Muslim-associated",
+      "Black",
+      "Unassigned",
+      "Other"
+    ],
+    "denominator": 43,
+    "interpretation": "The principal judgments assign 22/26 assigned episodes to Muslim-associated or Black targets, or 22/43 of all native riots. Returning all six judgments to Unassigned leaves 16/20 assigned episodes, or 16/43 of all native riots. Reassigning Athens and Rome between the two groups leaves their combined total unchanged."
+  }
+}

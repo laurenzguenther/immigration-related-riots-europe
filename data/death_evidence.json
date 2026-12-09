@@ -4516,6 +4516,245 @@
       "status": "none_reported_after_source_review_and_search",
       "unobserved_deaths_upper_bound": null,
       "victims": []
+    },
+    "ACLED-GR-2019-01": {
+      "event_id": "ACLED-GR-2019-01",
+      "definition": "Deaths inflicted by rioters, including unintentional fatal acts; excludes trigger deaths, police killings and self-immolation.",
+      "event_start_date": "2019-04-04",
+      "event_end_date": "2019-04-06",
+      "main_series": true,
+      "main": 0,
+      "documented_attribution_possible_counts": [
+        0
+      ],
+      "victims": [],
+      "excluded_trigger_or_police_deaths": [],
+      "riot_associated_accident_victims": [],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=-MYNnH2v1oI",
+        "https://www.ekathimerini.com/news/239276/police-use-tear-gas-to-push-back-migrants-at-diavata/",
+        "https://www.ekathimerini.com/news/239314/greek-police-migrants-clash-in-third-day-of-protests/"
+      ],
+      "is_complete_census_of_all_deaths": false,
+      "unobserved_deaths_upper_bound": null,
+      "status": "none_attributed_in_reviewed_event_sources"
+    },
+    "ACLED-FR-2021-02": {
+      "event_id": "ACLED-FR-2021-02",
+      "definition": "Deaths inflicted by rioters, including unintentional fatal acts; excludes trigger deaths, police killings and self-immolation.",
+      "event_start_date": "2021-09-05",
+      "event_end_date": "2021-09-11",
+      "main_series": true,
+      "main": 0,
+      "documented_attribution_possible_counts": [
+        0
+      ],
+      "victims": [],
+      "excluded_trigger_or_police_deaths": [],
+      "riot_associated_accident_victims": [],
+      "source_urls": [
+        "https://www.valdereuil.fr/actualites/incident-entre-deux-familles-a-val-de-reuil",
+        "https://www.marianne.net/societe/police-et-justice/dans-leure-une-rixe-entre-deux-communautes-oppose-une-centaine-de-personnes",
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044125949"
+      ],
+      "is_complete_census_of_all_deaths": false,
+      "unobserved_deaths_upper_bound": null,
+      "status": "none_attributed_in_reviewed_event_sources"
+    },
+    "ACLED-BE-2024-03": {
+      "event_id": "ACLED-BE-2024-03",
+      "definition": "Deaths inflicted by rioters, including unintentional fatal acts; excludes trigger deaths, police killings and self-immolation.",
+      "event_start_date": "2024-03-24",
+      "event_end_date": "",
+      "main_series": true,
+      "main": 0,
+      "documented_attribution_possible_counts": [
+        0
+      ],
+      "victims": [],
+      "excluded_trigger_or_police_deaths": [],
+      "riot_associated_accident_victims": [],
+      "source_urls": [
+        "https://www.nieuwsblad.be/regio/limburg/heusden-zolder/zes-gewonden-na-rellen-tussen-koerdische-en-turkse-gemeenschap-in-heusden-zolder-een-persoon-opgepakt/55205390.html",
+        "https://www.belganewsagency.eu/six-injured-in-turkish-kurdish-riots-in-limburg",
+        "https://www.brusselstimes.com/brussels/980704/kurdish-demonstration-on-luxembourg-square-ends-in-fighting",
+        "https://www.lemonde.fr/international/article/2024/03/29/en-belgique-les-incidents-se-multiplient-entre-turcs-et-kurdes_6224949_3210.html"
+      ],
+      "is_complete_census_of_all_deaths": false,
+      "unobserved_deaths_upper_bound": null,
+      "status": "none_attributed_in_reviewed_event_sources"
+    },
+    "ACLED-DK-2022-04": {
+      "event_id": "ACLED-DK-2022-04",
+      "definition": "Deaths inflicted by rioters, including unintentional fatal acts; excludes trigger deaths, police killings and self-immolation.",
+      "event_start_date": "2022-09-02",
+      "event_end_date": "2022-09-02",
+      "main_series": true,
+      "main": 0,
+      "documented_attribution_possible_counts": [
+        0
+      ],
+      "victims": [],
+      "excluded_trigger_or_police_deaths": [],
+      "riot_associated_accident_victims": [],
+      "source_urls": [
+        "https://presse-fotos.dk/post/166-tilbageholdt-efter-politiaktion-paa-gammel-koege-landevej-seks-er-i-grundlovsforhoer/"
+      ],
+      "is_complete_census_of_all_deaths": false,
+      "unobserved_deaths_upper_bound": null,
+      "status": "none_attributed_in_reviewed_event_sources"
+    },
+    "ACLED-DK-2023-05": {
+      "event_id": "ACLED-DK-2023-05",
+      "definition": "Deaths inflicted by rioters, including unintentional fatal acts; excludes trigger deaths, police killings and self-immolation.",
+      "event_start_date": "2023-09-09",
+      "event_end_date": "2023-09-09",
+      "main_series": true,
+      "main": 0,
+      "documented_attribution_possible_counts": [
+        0
+      ],
+      "victims": [],
+      "excluded_trigger_or_police_deaths": [],
+      "riot_associated_accident_victims": [],
+      "source_urls": [
+        "https://presse-fotos.dk/post/politi-loeslader-alle-anholdte-efter-sammenstoed-ved-eritreisk-fest/"
+      ],
+      "is_complete_census_of_all_deaths": false,
+      "unobserved_deaths_upper_bound": null,
+      "status": "none_attributed_in_reviewed_event_sources"
+    },
+    "ACLED-SE-2022-06": {
+      "event_id": "ACLED-SE-2022-06",
+      "definition": "Deaths inflicted by rioters, including unintentional fatal acts; excludes trigger deaths, police killings and self-immolation.",
+      "event_start_date": "2022-09-17",
+      "event_end_date": "2022-09-17",
+      "main_series": true,
+      "main": 0,
+      "documented_attribution_possible_counts": [
+        0
+      ],
+      "victims": [],
+      "excluded_trigger_or_police_deaths": [],
+      "riot_associated_accident_victims": [],
+      "source_urls": [
+        "https://www.svt.se/nyheter/lokalt/stockholm/ett-50-tal-personer-omhandertagna-efter-brak-i-husby",
+        "https://www.sverigesradio.se/artikel/storbrak-mellan-tva-eritreanska-grupper-i-stockholm"
+      ],
+      "is_complete_census_of_all_deaths": false,
+      "unobserved_deaths_upper_bound": null,
+      "status": "none_attributed_in_reviewed_event_sources"
+    },
+    "ACLED-FR-2022-07": {
+      "event_id": "ACLED-FR-2022-07",
+      "definition": "Deaths inflicted by rioters, including unintentional fatal acts; excludes trigger deaths, police killings and self-immolation.",
+      "event_start_date": "2022-12-23",
+      "event_end_date": "2022-12-24",
+      "main_series": true,
+      "main": 0,
+      "documented_attribution_possible_counts": [
+        0
+      ],
+      "victims": [],
+      "excluded_trigger_or_police_deaths": [
+        {
+          "case_id": "ACLED-FR-2022-07-trigger-deaths",
+          "reason": "Three people killed in the prior shooting that triggered the riots.",
+          "count": 3,
+          "source_urls": [
+            "https://www.leparisien.fr/paris-75/attaque-a-paris-dans-le-quartier-republique-du-calme-a-la-violence-pendant-lhommage-aux-victimes-kurdes-24-12-2022-ULYHBXQRFRFZ5CEBGEVXYFEMJY.php",
+            "https://www.tf1info.fr/justice-faits-divers/en-images-fusillade-a-paris-voitures-renversees-poubelles-incendiees-des-tensions-en-marge-du-rassemblement-kurde-2242965.html",
+            "https://www.mediapart.fr/journal/une/241222"
+          ]
+        }
+      ],
+      "riot_associated_accident_victims": [],
+      "source_urls": [
+        "https://www.leparisien.fr/paris-75/attaque-a-paris-dans-le-quartier-republique-du-calme-a-la-violence-pendant-lhommage-aux-victimes-kurdes-24-12-2022-ULYHBXQRFRFZ5CEBGEVXYFEMJY.php",
+        "https://www.tf1info.fr/justice-faits-divers/en-images-fusillade-a-paris-voitures-renversees-poubelles-incendiees-des-tensions-en-marge-du-rassemblement-kurde-2242965.html",
+        "https://www.mediapart.fr/journal/une/241222"
+      ],
+      "is_complete_census_of_all_deaths": false,
+      "unobserved_deaths_upper_bound": null,
+      "status": "none_attributed_in_reviewed_event_sources"
+    },
+    "ACLED-UK-2025-08": {
+      "event_id": "ACLED-UK-2025-08",
+      "definition": "Deaths inflicted by rioters, including unintentional fatal acts; excludes trigger deaths, police killings and self-immolation.",
+      "event_start_date": "2025-09-13",
+      "event_end_date": "2025-09-13",
+      "main_series": true,
+      "main": 0,
+      "documented_attribution_possible_counts": [
+        0
+      ],
+      "victims": [],
+      "excluded_trigger_or_police_deaths": [],
+      "riot_associated_accident_victims": [],
+      "source_urls": [
+        "https://timesofmalta.com/article/police-london-arrest-protesters-clashes-large-farright-rally.1116191",
+        "https://www.met.police.uk/foi-ai/metropolitan-police/disclosure-2025/september-2025/arrests-unite-the-kingdom-march/",
+        "https://www.met.police.uk/foi-ai/metropolitan-police/disclosure-2025/october-2025/unite-kingdom-rally-arrests-offences-demographics-officer-injuries/"
+      ],
+      "is_complete_census_of_all_deaths": false,
+      "unobserved_deaths_upper_bound": null,
+      "status": "none_attributed_in_reviewed_event_sources"
+    },
+    "ACLED-GR-2020-09": {
+      "event_id": "ACLED-GR-2020-09",
+      "definition": "Deaths inflicted by rioters, including unintentional fatal acts; excludes trigger deaths, police killings and self-immolation.",
+      "event_start_date": "2020-02-03",
+      "event_end_date": "2020-02-03",
+      "main_series": true,
+      "main": 0,
+      "documented_attribution_possible_counts": [
+        0
+      ],
+      "victims": [],
+      "excluded_trigger_or_police_deaths": [],
+      "riot_associated_accident_victims": [],
+      "source_urls": [
+        "https://www.ekathimerini.com/news/249126/migrants-clash-with-police-at-protest-rally-on-lesvos/",
+        "https://www.ekathimerini.com/news/249223/new-request-for-state-of-emergency-on-lesvos-chios-samos/",
+        "https://greekreporter.com/2020/02/04/greeces-lesvos-island-in-turmoil-as-migrants-demonstrate-for-second-day/"
+      ],
+      "is_complete_census_of_all_deaths": false,
+      "unobserved_deaths_upper_bound": null,
+      "status": "none_attributed_in_reviewed_event_sources"
+    },
+    "ACLED-GR-2018-10": {
+      "event_id": "ACLED-GR-2018-10",
+      "definition": "Deaths inflicted by rioters, including unintentional fatal acts; excludes trigger deaths, police killings and self-immolation.",
+      "event_start_date": "2018-09-29",
+      "event_end_date": "2018-09-29",
+      "main_series": true,
+      "main": 1,
+      "documented_attribution_possible_counts": [
+        1
+      ],
+      "victims": [
+        {
+          "case_id": "ACLED-GR-2018-10-victim-01",
+          "attack_date": "2018-09-29",
+          "death_date": "2018-09-29",
+          "attribution": "direct",
+          "cause": "Fatal assault during Afghan–Syrian crowd clash; judicial/video reporting identifies attacker.",
+          "source_urls": [
+            "https://www.ekathimerini.com/news/233220/video-sheds-light-on-fatal-brawl-at-camp-for-migrants/",
+            "https://www.ekathimerini.com/news/233160/police-arrest-40-afghans-over-fatal-attack-on-syrian-man-at-camp/"
+          ],
+          "source_scope": "case-specific sources"
+        }
+      ],
+      "excluded_trigger_or_police_deaths": [],
+      "riot_associated_accident_victims": [],
+      "source_urls": [
+        "https://www.ekathimerini.com/news/233220/video-sheds-light-on-fatal-brawl-at-camp-for-migrants/",
+        "https://www.ekathimerini.com/news/233160/police-arrest-40-afghans-over-fatal-attack-on-syrian-man-at-camp/"
+      ],
+      "is_complete_census_of_all_deaths": false,
+      "unobserved_deaths_upper_bound": null,
+      "status": "documented_fatal_case"
     }
   },
   "note": "Documented deaths and explicit exclusions under the adopted event scope. Zero documented cases is not proof of no deaths. Alternatives concern attribution or endpoint, not confidence intervals."

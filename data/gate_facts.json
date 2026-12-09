@@ -8828,6 +8828,249 @@
         "violent_stage1_not_shown": false
       },
       "fixed_out": null
+    },
+    {
+      "event_id": "ACLED-GR-2019-01",
+      "facts": {
+        "violent_count_status": "counted",
+        "violent_low": 200,
+        "violent_high": null,
+        "violent_evidence_text": "AP distinguishes about 200 people clashing and throwing stones on 4 April from more than 500 attendees.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2019-04-04",
+          "2019-04-05",
+          "2019-04-06"
+        ],
+        "days": 3,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "violent_count_precision": "approximate source estimate",
+        "localities": 1
+      },
+      "fixed_out": null
+    },
+    {
+      "event_id": "ACLED-FR-2021-02",
+      "facts": {
+        "violent_count_status": "counted",
+        "violent_low": 100,
+        "violent_high": null,
+        "violent_evidence_text": "Municipal and police-sourced reporting describes about 100 people actually fighting on 5 September.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2021-09-05",
+          "2021-09-06",
+          "2021-09-11"
+        ],
+        "days": 3,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "violent_count_precision": "approximate source estimate",
+        "localities": 1,
+        "uncertain_dates": [
+          "2021-09-07"
+        ]
+      },
+      "fixed_out": null
+    },
+    {
+      "event_id": "ACLED-BE-2024-03",
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Contemporary reporting and BEL3287 describe hundreds involved in the Heusden-Zolder clashes.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2024-03-24",
+          "2024-03-25"
+        ],
+        "days": 2,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "violent_qualitative_pass": true,
+        "violent_qualitative_floor": 200,
+        "violent_wording_verification": "hundreds in clashes; qualitative floor for sensitivity only",
+        "localities": 3,
+        "uncertain_dates": [
+          "2024-03-26",
+          "2024-03-27"
+        ],
+        "violent_qualitative_basis": "wording"
+      },
+      "fixed_out": null
+    },
+    {
+      "event_id": "ACLED-DK-2022-04",
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Fighting, attempted attacks on attendees and stones thrown at police; actual violent participants uncounted.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2022-09-02"
+        ],
+        "days": 1,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "arrests": 166,
+        "localities": 1
+      },
+      "fixed_out": null
+    },
+    {
+      "event_id": "ACLED-DK-2023-05",
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Opponents attempted entry to an Eritrean festival and some threw stones at police; violent participants uncounted.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2023-09-09"
+        ],
+        "days": 1,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "arrests": 67,
+        "localities": 1
+      },
+      "fixed_out": null
+    },
+    {
+      "event_id": "ACLED-SE-2022-06",
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Large fight between two Eritrean groups; actual violent count unmeasured.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2022-09-17"
+        ],
+        "days": 1,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "arrests": 105,
+        "localities": 1
+      },
+      "fixed_out": null
+    },
+    {
+      "event_id": "ACLED-FR-2022-07",
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Eyewitness reporting describes several dozen violent participants, including Kurdish/PKK participants; not a measured minimum of 50.",
+        "composition": {
+          "basis": "borderline",
+          "reason": "Kurdish majority inferred from eyewitness descriptions, not participant counts"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2022-12-23",
+          "2022-12-24"
+        ],
+        "days": 2,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "localities": 2,
+        "crowd_total": 2000,
+        "crowd_total_precision": "qualitative lower bound from several thousand, not a measured count"
+      },
+      "fixed_out": null
+    },
+    {
+      "event_id": "ACLED-UK-2025-08",
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Attacks on police by part of the anti-immigration march; violent participants uncounted.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2025-09-13"
+        ],
+        "days": 1,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "localities": 1,
+        "crowd_total": 100000,
+        "crowd_total_precision": "reported lower bound; over 100,000",
+        "arrests": 22
+      },
+      "fixed_out": null
+    },
+    {
+      "event_id": "ACLED-GR-2020-09",
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "ACLED describes 500–1,000 breakaway rioters; contemporaneous reporting confirms substantial clashes, fires and attempts to break a police cordon but does not independently separate all violent participants from the crowd.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2020-02-03"
+        ],
+        "days": 1,
+        "deaths_any": 0,
+        "deaths_rioters": 0,
+        "localities": 1,
+        "crowd_total": 2000,
+        "crowd_total_precision": "approximate source estimate",
+        "uncertain_dates": [
+          "2020-02-04"
+        ]
+      },
+      "fixed_out": null
+    },
+    {
+      "event_id": "ACLED-GR-2018-10",
+      "facts": {
+        "violent_count_status": "uncounted-qualitative",
+        "violent_low": null,
+        "violent_high": null,
+        "violent_evidence_text": "Dozens of Afghans and Syrians fought; a precise minimum of 50 is not shown.",
+        "composition": {
+          "basis": "direct"
+        },
+        "date_precision": "day",
+        "violent_dates": [
+          "2018-09-29"
+        ],
+        "days": 1,
+        "deaths_any": 1,
+        "deaths_rioters": 1,
+        "localities": 1
+      },
+      "fixed_out": null
     }
   ],
   "note": "Coded gate facts per candidate, read by code/classify.py. See docs/CODEBOOK.md."

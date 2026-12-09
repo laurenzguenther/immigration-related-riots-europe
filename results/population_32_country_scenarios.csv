@@ -1,22 +1,22 @@
 scenario,group,immigrant_origin_population,population_share,assigned_riots,share_of_assigned_riots,rate_vs_other,muslim_majority_rate_vs_black
-primary,Muslim-majority origin (non-Black),30523988,0.241188,42,0.857143,115.620024,2.752993
-primary,Black,12004617,0.094856,6,0.122449,41.997939,2.752993
-primary,Other immigrant origins,84028194,0.663956,1,0.020408,1.0,2.752993
-calibration_2023,Muslim-majority origin (non-Black),30635608,0.242783,42,0.857143,114.487509,2.751032
-calibration_2023,Black,12039933,0.095415,6,0.122449,41.616209,2.751032
-calibration_2023,Other immigrant origins,83509392,0.661802,1,0.020408,1.0,2.751032
-foreign_born_only_for_27,Muslim-majority origin (non-Black),27558547,0.266171,42,0.857143,99.417396,2.729366
-foreign_born_only_for_27,Black,10745337,0.103782,6,0.122449,36.425089,2.729366
-foreign_born_only_for_27,Other immigrant origins,65233308,0.630047,1,0.020408,1.0,2.729366
-later_generation_completion_for_27,Muslim-majority origin (non-Black),32529662,0.235468,42,0.857143,119.857352,2.751831
-later_generation_completion_for_27,Black,12788017,0.092567,6,0.122449,43.555498,2.751831
-later_generation_completion_for_27,Other immigrant origins,92831408,0.671965,1,0.020408,1.0,2.751831
-unknown_to_muslim_majority,Muslim-majority origin (non-Black),32373462,0.256789,42,0.857143,106.057587,2.58349
-unknown_to_muslim_majority,Black,11948075,0.094773,6,0.122449,41.052056,2.58349
-unknown_to_muslim_majority,Other immigrant origins,81748841,0.648438,1,0.020408,1.0,2.58349
-unknown_to_black,Muslim-majority origin (non-Black),30426848,0.240693,42,0.857143,114.844121,2.941954
-unknown_to_black,Black,12787770,0.101158,6,0.122449,39.03668,2.941954
-unknown_to_black,Other immigrant origins,83198682,0.658148,1,0.020408,1.0,2.941954
-unknown_to_other,Muslim-majority origin (non-Black),30306599,0.239336,42,0.857143,116.927196,2.75968
-unknown_to_other,Black,11948075,0.094356,6,0.122449,42.369833,2.75968
-unknown_to_other,Other immigrant origins,84372991,0.666308,1,0.020408,1.0,2.75968
+primary,Muslim-majority origin (non-Black),30523988,0.241188,44,0.846154,121.125739,2.472075
+primary,Black,12004617,0.094856,7,0.134615,48.997595,2.472075
+primary,Other immigrant origins,84028194,0.663956,1,0.019231,1.0,2.472075
+calibration_2023,Muslim-majority origin (non-Black),30635608,0.242783,44,0.846154,119.939295,2.470314
+calibration_2023,Black,12039933,0.095415,7,0.134615,48.552244,2.470314
+calibration_2023,Other immigrant origins,83509392,0.661802,1,0.019231,1.0,2.470314
+foreign_born_only_for_27,Muslim-majority origin (non-Black),27558547,0.266171,44,0.846154,104.151557,2.450859
+foreign_born_only_for_27,Black,10745337,0.103782,7,0.134615,42.495937,2.450859
+foreign_born_only_for_27,Other immigrant origins,65233308,0.630047,1,0.019231,1.0,2.450859
+later_generation_completion_for_27,Muslim-majority origin (non-Black),32529662,0.235468,44,0.846154,125.564845,2.471032
+later_generation_completion_for_27,Black,12788017,0.092567,7,0.134615,50.814747,2.471032
+later_generation_completion_for_27,Other immigrant origins,92831408,0.671965,1,0.019231,1.0,2.471032
+unknown_to_muslim_majority,Muslim-majority origin (non-Black),32373462,0.256789,44,0.846154,111.107949,2.319869
+unknown_to_muslim_majority,Black,11948075,0.094773,7,0.134615,47.894065,2.319869
+unknown_to_muslim_majority,Other immigrant origins,81748841,0.648438,1,0.019231,1.0,2.319869
+unknown_to_black,Muslim-majority origin (non-Black),30426848,0.240693,44,0.846154,120.312888,2.641755
+unknown_to_black,Black,12787770,0.101158,7,0.134615,45.542794,2.641755
+unknown_to_black,Other immigrant origins,83198682,0.658148,1,0.019231,1.0,2.641755
+unknown_to_other,Muslim-majority origin (non-Black),30306599,0.239336,44,0.846154,122.495158,2.47808
+unknown_to_other,Black,11948075,0.094356,7,0.134615,49.431472,2.47808
+unknown_to_other,Other immigrant origins,84372991,0.666308,1,0.019231,1.0,2.47808

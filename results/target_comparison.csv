@@ -1,0 +1,10 @@
+variant,group,events,assigned_events,unassigned_events,share_assigned,share_all_native
+principal target assignments,Muslim-associated origin regions,17,26,17,0.6538461538461539,0.3953488372093023
+principal target assignments,Black origin regions,5,26,17,0.19230769230769232,0.11627906976744186
+principal target assignments,Other identified region,4,26,17,0.15384615384615385,0.09302325581395349
+all six judgments unassigned,Muslim-associated origin regions,12,20,23,0.6,0.27906976744186046
+all six judgments unassigned,Black origin regions,4,20,23,0.2,0.09302325581395349
+all six judgments unassigned,Other identified region,4,20,23,0.2,0.09302325581395349
+Athens and Rome assigned Black,Muslim-associated origin regions,15,26,17,0.5769230769230769,0.3488372093023256
+Athens and Rome assigned Black,Black origin regions,7,26,17,0.2692307692307692,0.16279069767441862
+Athens and Rome assigned Black,Other identified region,4,26,17,0.15384615384615385,0.09302325581395349

@@ -348,6 +348,12 @@ def main():
     for label, v, popkey in variants:
         for scope, evs in [('main series', events), ('clear events only', clear)]:
             add('(e) origin groups and assignment', f'{label}; {scope}', evs, '', weights[v], popkey)
+    # Keep the new Paris assignment uncertainty visible as a one-event test.
+    paris_unassigned = {eid: dict(credit) for eid, credit in w.items()}
+    paris_unassigned['ACLED-FR-2022-07'] = {g: 0.0 for g in GROUPS}
+    for scope, evs in [('main series', events), ('clear events only', clear)]:
+        add('(e) origin groups and assignment', f'Paris December 2022 origin undetermined; {scope}', evs,
+            'Paris origin unassigned; event retained' if scope == 'main series' else 'Paris already excluded under clear-only scope; no additional change', paris_unassigned)
     write_csv('robustness.csv', rows)
     figures(events, rolling, annual, main_res, comp, len(matched) - main_res['origin_comparison_1990_2024']['origin_undetermined'])
     trend = [r['ratio'] for r in rows if not r['family'].startswith('(e)')]
@@ -364,161 +370,13 @@ def main():
     nd = lambda x: 'not defined (no assigned Other riot)' if x is None else f'{x:.2f}'
     d = main_res['origin_comparison_1990_2024']['muslim_majority_rate_vs_black']
     print(f"Muslim-majority rate vs Other, five countries 1990-2024: {nd(rng[0])} as assigned, {nd(rng[1])} with the low-confidence assignments undetermined. Muslim-majority rate vs Black: {nd(d['main'])}.")
-    print(f'Wrote {len(list(RES.iterdir()))} tables to results/ and {len(list(FIG.glob("*.png")))} figures to figures/.')
+    print(f'Wrote {len(list(RES.iterdir()))} tables to results/ and {len(list(FIG.glob("fig*.png")))} figures to figures/.')
 
 
-# ---------------------------------------------------------------- figures
+# The figure module reads the tables just written above.
 def figures(events, rolling, annual, main_res, comp, n_assigned):
-    os.environ.setdefault('MPLCONFIGDIR', str(Path('/tmp') / 'europe-riots-mpl'))
-    import numpy as np
-    import matplotlib
-    matplotlib.use('Agg')
-    import matplotlib.pyplot as plt
-    from matplotlib.colors import ListedColormap
-    from matplotlib.ticker import MaxNLocator
-    # the published post's colours for the four event types in every figure.
-    colors = dict(zip(DIRECTIONS, ['#2E6E8E', '#C44E4E', '#7B4FA0', '#C99A3C']))
-    ocolors = ['#2E6E8E', '#7B4FA0', '#C99A3C']
-    names = {'UK': 'United Kingdom', 'FR': 'France', 'DE': 'Germany', 'BE': 'Belgium', 'NL': 'Netherlands', 'SE': 'Sweden', 'IT': 'Italy', 'ES': 'Spain', 'GR': 'Greece',
-             'NO': 'Norway', 'AT': 'Austria', 'IE': 'Ireland', 'CY': 'Cyprus', 'MT': 'Malta', 'BG': 'Bulgaria', 'BA': 'Bosnia and Herzegovina', 'RO': 'Romania', 'RS': 'Serbia',
-             'SK': 'Slovakia', 'UA': 'Ukraine', 'CH': 'Switzerland', 'DK': 'Denmark', 'PL': 'Poland', 'LT': 'Lithuania', 'PT': 'Portugal', 'HU': 'Hungary', 'CZ': 'Czechia', 'FI': 'Finland', 'LU': 'Luxembourg', 'SI': 'Slovenia', 'HR': 'Croatia', 'MK': 'North Macedonia', 'EE': 'Estonia', 'LV': 'Latvia', 'XK': 'Kosovo', 'AL': 'Albania'}
-    plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 12, 'axes.labelsize': 12, 'xtick.labelsize': 11, 'ytick.labelsize': 11, 'legend.fontsize': 10.5,
-                         'axes.spines.top': False, 'axes.spines.right': False, 'svg.hashsalt': 'europe-riots-v6-7', 'savefig.dpi': 300})
-    def save(fig, name):
-        fig.savefig(FIG / f'{name}.png', bbox_inches='tight', dpi=300, metadata={'Software': 'europe-riots v6.9'})
-        fig.savefig(FIG / f'{name}.svg', bbox_inches='tight', dpi=300, metadata={'Creator': 'europe-riots v6.9', 'Date': '2026-11-30'})
-        plt.close(fig)
-    def grid(ax, axis='y'):
-        ax.grid(axis=axis, alpha=.17)
-        ax.set_axisbelow(True)
-    # Figure 1: smoothed annual frequency. Annual counts by type, smoothed with a
-    # Gaussian kernel (sigma 1.6 years, weights renormalised inside the data range); 1948-2025, partial 2026 omitted.
-    years = np.arange(1948, 2026)
-    def smooth(v, sigma=1.6):
-        idx = np.arange(len(v))
-        return np.array([float((v * np.exp(-.5 * ((idx - i) / sigma) ** 2)).sum() / np.exp(-.5 * ((idx - i) / sigma) ** 2).sum()) for i in idx])
-    published = {DIRECTIONS[0]: ('#2E6E8E', 'Riots by immigrants', 2.6), DIRECTIONS[1]: ('#C44E4E', 'Riots by natives', 2.6),
-                 DIRECTIONS[2]: ('#7B4FA0', 'Clashes: natives vs immigrants', 2.0), DIRECTIONS[3]: ('#C99A3C', 'Clashes: immigrants vs immigrants', 2.0)}
-    with plt.rc_context({'font.size': 11, 'axes.labelsize': 11, 'xtick.labelsize': 10, 'ytick.labelsize': 10, 'legend.fontsize': 9.2}):
-        fig, ax = plt.subplots(figsize=(9.4, 5.6))
-        for d in DIRECTIONS:
-            vals = np.array([sum(1 for r in events if r['direction'] == d and r['year'] == y) for y in years], dtype=float)
-            color, label, lw = published[d]
-            ax.plot(years, smooth(vals), color=color, lw=lw, label=label, zorder=3)
-        ax.set_xlim(1948, 2025)
-        ax.set_ylim(bottom=0)
-        ax.grid(axis='y', color='#777777', alpha=.13, lw=.7)
-        ax.set_ylabel('Qualifying events per year (smoothed)')
-        ax.set_xlabel('Year')
-        ax.legend(frameon=False, loc='upper left')
-        save(fig, 'fig1_frequency')
-    # Figure 2: geography.
-    # Figure 2: events by country and eleven-year block.
-    periods = [(x['covered_from'], x['end']) for x in sorted(block_bounds(), key=lambda x: x['covered_from'])]
-    n = len(periods)
-    countries = sorted({r['country'] for r in events}, key=lambda c: (-sum(r['country'] == c for r in events), names.get(c, c)))
-    m = np.array([[sum(r['country'] == c and a <= r['year'] <= b for r in events) for a, b in periods] for c in countries])
-    fig, (top, ax) = plt.subplots(2, 1, figsize=(9.6, 8.8), gridspec_kw={'height_ratios': [1, len(countries)], 'hspace': .13}, sharex=True)
-    top.imshow(np.ones((1, n)), cmap=ListedColormap(['#E7E9EC']), aspect='auto')
-    top.set_yticks([0], ['Europe total'])
-    top.tick_params(axis='x', bottom=False, labelbottom=False)
-    for j, v in enumerate(m.sum(axis=0)):
-        top.text(j, 0, str(v), ha='center', va='center', weight='bold')
-    cmap = plt.colormaps['Blues'].copy()
-    cmap.set_under('white')
-    im = ax.imshow(m, cmap=cmap, vmin=.5, vmax=max(1, m.max()), aspect='auto')
-    for i in range(len(countries)):
-        for j in range(n):
-            if m[i, j]:
-                ax.text(j, i, str(m[i, j]), ha='center', va='center', color='white' if m[i, j] > m.max() * .55 else '#27323C', fontsize=10.5)
-    ax.set_yticks(range(len(countries)), [names.get(c, c) for c in countries])
-    ax.set_xticks(range(n), [f'{a}\n–{b}' if b != 2026 else f'{a}\n–Nov 2026' for a, b in periods])
-    ax.set_xlabel('11-year block (1948–49 and 2016–Nov 2026 are partial)')
-    ax.set_ylabel('Host country')
-    for a in (top, ax):
-        for sp in a.spines.values():
-            sp.set_visible(False)
-    fig.colorbar(im, ax=[top, ax], shrink=.65, pad=.025, label='Events')
-    save(fig, 'fig2_geography')
-    # Figure 3: spread and crowd scores.
-    fig, axs = plt.subplots(1, 2, figsize=(10, 4.2))
-    for ax, field in zip(axs, ('spread', 'crowd')):
-        prev = tuple(int(x) for x in main_res['five_year_windows_robustness_only'][field]['previous_peak_windows'][0].split('-'))
-        sel = sorted([r for r in rolling if r['direction'] == 'all' and (r['start'], r['end']) in [prev, (2020, 2024), (2021, 2025)]], key=lambda r: r['end'])
-        vals = [r[f'{field}_main'] for r in sel]
-        lo = [v - r[f'{field}_lower'] for v, r in zip(vals, sel)]
-        hi = [r[f'{field}_upper'] - v for v, r in zip(vals, sel)]
-        ax.barh(range(3), vals, color=['#AAB7C0', colors[DIRECTIONS[0]], '#8E9EAA'], height=.56, xerr=[lo, hi], error_kw={'capsize': 4, 'lw': 1.4, 'ecolor': '#26323D'})
-        ax.set_yticks(range(3), [f"{r['start']}–{r['end']}" for r in sel])
-        ax.invert_yaxis()
-        ax.set_xlabel(f'Five-year sum of {field} points')
-        ax.set_xlim(0, max(v + x for v, x in zip(vals, hi)) * 1.19)
-        for i, (v, x) in enumerate(zip(vals, hi)):
-            ax.text(v + x + 1, i, str(v), va='center', fontsize=12)
-        grid(ax, 'x')
-    fig.tight_layout(w_pad=2)
-    save(fig, 'fig3_severity_scores')
-    # Figure 4: origins and targets.
-    labels = ['Muslim-majority origin\n(non-Black)', 'Black', 'Other immigrant origins']
-    fig, axs = plt.subplots(1, 2, figsize=(11, 4.0))
-    vals = [main_res['assigned_immigrant_riots_all_years'][g] for g in GROUPS]
-    axs[0].barh(range(3), vals, color=ocolors, height=.6)
-    axs[0].set_yticks(range(3), labels)
-    axs[0].invert_yaxis()
-    axs[0].set_xlabel('Immigrant-riot episodes by assigned origin group\n1948–30 November 2026; origin undetermined excluded')
-    axs[0].set_xlim(0, max(vals) * 1.19)
-    for i, v in enumerate(vals):
-        axs[0].text(v + .35, i, f'{v:g}', va='center')
-    concepts = ['Muslim-associated origin regions', 'Black origin regions', 'Other identified region']
-    vals = [sum(r['direction'] == DIRECTIONS[1] and r['target_origin_concept'] == c for r in events) for c in concepts]
-    axs[1].barh(range(3), vals, color=ocolors, height=.6)
-    axs[1].set_yticks(range(3), ['Muslim-associated', 'Black', 'Other identified'])
-    axs[1].invert_yaxis()
-    axs[1].set_xlabel('Native riots by identified target group\n1948–30 November 2026\nMixed, unknown and inapplicable\ntarget groups excluded', fontsize=11)
-    axs[1].set_xlim(0, max(vals) * 1.19)
-    for i, v in enumerate(vals):
-        axs[1].text(v + .15, i, str(v), va='center')
-    fig.tight_layout(w_pad=2.6)
-    save(fig, 'fig4_origins_targets')
-    # Figure 5: population comparison.
-    shares = [r['share_of_assigned_riots'] * 100 for r in comp]
-    ps = [r['population_share'] * 100 for r in comp]
-    lo = [(r['population_share'] - r['population_share_lower']) * 100 for r in comp]
-    hi = [(r['population_share_upper'] - r['population_share']) * 100 for r in comp]
-    fig, ax = plt.subplots(figsize=(10, 5.4))
-    y = np.arange(3)
-    ax.barh(y - .18, shares, .32, label=f'Share of immigrant-riot episodes with an assigned origin, 1990–2024 ({n_assigned} episodes)', color=colors[DIRECTIONS[0]])
-    ax.barh(y + .18, ps, .32, label='Share of the immigrant-origin population (immigrants and their descendants), around 2020', color='#AAB7C0', xerr=[lo, hi], error_kw={'capsize': 4, 'lw': 1.3, 'ecolor': '#26323D'})
-    for i, (a, b, x) in enumerate(zip(shares, ps, hi)):
-        ax.text(a + .8, i - .18, f'{a:.1f}%', va='center', fontsize=10.5)
-        ax.text(b + x + .8, i + .18, f'{b:.1f}%', va='center', fontsize=10.5)
-    ax.set_yticks(y, labels)
-    ax.invert_yaxis()
-    ax.set_xlim(0, 100)
-    ax.set_xlabel('Share (%) in France, Germany, the Netherlands, Sweden and the UK\nPopulation: immigrant-origin population (immigrants and descendants), around 2020\nRiots: 1990–2024; origin-undetermined episodes excluded')
-    ax.legend(loc='upper center', bbox_to_anchor=(.5, -.30), ncol=1, frameon=False)
-    grid(ax, 'x')
-    save(fig, 'fig5_population_comparison')
-    # Figure 6: triggers.
-    triggers = [('PoliceIncident', 'Police contact'), ('CrimeByImmigrantMinority', 'Crime by immigrant'), ('RumouredCrime', 'Crime rumour'), ('AsylumShelterSiting', 'Asylum accommodation'),
-                ('MigrantCampConditions', 'Migrant-camp conditions'), ('FootballCelebration', 'Sports event'), ('OrganisedMarchNoSingleIncident', 'Organised march or gathering'),
-                ('ReligiousOffence', 'Religious offence'), ('Other', 'Other trigger')]
-    fig, ax = plt.subplots(figsize=(10, 6.2))
-    y = np.arange(len(triggers))
-    width = .17
-    allv = []
-    for i, d in enumerate(DIRECTIONS):
-        sub = [r for r in events if r['direction'] == d]
-        vals = [sum(r['immediate_trigger'] == k for r in sub) / len(sub) * 100 for k, _ in triggers]
-        allv += vals
-        ax.barh(y + (i - 1.5) * width, vals, height=width * .92, color=colors[d], label=f'{d.capitalize()} (n={len(sub)})')
-    ax.set_yticks(y, [lab for _, lab in triggers])
-    ax.invert_yaxis()
-    ax.set_xlabel('Share of each event type (%)')
-    ax.set_xlim(0, max(allv) * 1.1)
-    grid(ax, 'x')
-    ax.legend(loc='upper center', bbox_to_anchor=(.5, -.13), ncol=2, frameon=False)
-    save(fig, 'fig6_triggers')
+    from build_figures import main as build_figures
+    build_figures()
 
 
 if __name__ == '__main__':

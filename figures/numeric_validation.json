@@ -1,0 +1,835 @@
+{
+  "included_events": 155,
+  "periods": [
+    {
+      "period": "1948-1949",
+      "years_covered": 2,
+      "events": 1,
+      "events_per_year": 0.5
+    },
+    {
+      "period": "1950-1960",
+      "years_covered": 11,
+      "events": 3,
+      "events_per_year": 0.2727272727272727
+    },
+    {
+      "period": "1961-1971",
+      "years_covered": 11,
+      "events": 3,
+      "events_per_year": 0.2727272727272727
+    },
+    {
+      "period": "1972-1982",
+      "years_covered": 11,
+      "events": 13,
+      "events_per_year": 1.1818181818181819
+    },
+    {
+      "period": "1983-1993",
+      "years_covered": 11,
+      "events": 16,
+      "events_per_year": 1.4545454545454546
+    },
+    {
+      "period": "1994-2004",
+      "years_covered": 11,
+      "events": 15,
+      "events_per_year": 1.3636363636363635
+    },
+    {
+      "period": "2005-2015",
+      "years_covered": 11,
+      "events": 40,
+      "events_per_year": 3.6363636363636362
+    },
+    {
+      "period": "2016-2026",
+      "years_covered": 10.915068493150685,
+      "events": 64,
+      "events_per_year": 5.863453815261044
+    }
+  ],
+  "figures": {
+    "fig1_frequency": {
+      "immigrant riot": [
+        0,
+        1,
+        0,
+        8,
+        7,
+        8,
+        22,
+        32
+      ],
+      "native riot": [
+        1,
+        1,
+        2,
+        3,
+        8,
+        4,
+        9,
+        15
+      ],
+      "native–immigrant clash": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        3,
+        5,
+        2
+      ],
+      "inter-immigrant clash": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        15
+      ]
+    },
+    "fig2_geography": {
+      "countries": [
+        "UK",
+        "DE",
+        "FR",
+        "BE",
+        "NL",
+        "GR",
+        "SE",
+        "IT",
+        "ES",
+        "DK",
+        "IE",
+        "AT",
+        "BA",
+        "BG",
+        "CY",
+        "MT",
+        "NO",
+        "PT",
+        "RO",
+        "RS",
+        "SK",
+        "UA"
+      ],
+      "counts": [
+        [
+          1,
+          2,
+          2,
+          7,
+          4,
+          6,
+          7,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          8,
+          2,
+          4,
+          10
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          9,
+          11
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "fig3_severity_scores": {
+      "spread": {
+        "immigrant riot": [
+          0,
+          1,
+          0,
+          10,
+          8,
+          10,
+          39,
+          50
+        ],
+        "native riot": [
+          1,
+          2,
+          2,
+          3,
+          8,
+          4,
+          9,
+          21
+        ],
+        "native–immigrant clash": [
+          0,
+          1,
+          2,
+          1,
+          1,
+          3,
+          5,
+          4
+        ],
+        "inter-immigrant clash": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          5,
+          16
+        ]
+      },
+      "crowd": {
+        "immigrant riot": [
+          0,
+          3,
+          0,
+          19,
+          15,
+          17,
+          44,
+          62
+        ],
+        "native riot": [
+          3,
+          2,
+          4,
+          6,
+          15,
+          8,
+          16,
+          31
+        ],
+        "native–immigrant clash": [
+          0,
+          3,
+          2,
+          1,
+          2,
+          6,
+          10,
+          4
+        ],
+        "inter-immigrant clash": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          7,
+          28
+        ]
+      }
+    },
+    "fig4_origins_targets": {
+      "left_native_targets": [
+        17,
+        5,
+        4
+      ],
+      "right_immigrant_origins": [
+        47,
+        14,
+        3
+      ],
+      "native_denominator": 26,
+      "immigrant_denominator": 64,
+      "native_percentages": [
+        65.38461538461539,
+        19.230769230769234,
+        15.384615384615385
+      ],
+      "immigrant_percentages": [
+        73.4375,
+        21.875,
+        4.6875
+      ],
+      "excluded_native_events": 17,
+      "excluded_immigrant_events": 14,
+      "native_unassigned_components": {
+        "unresolved": 13,
+        "target_inapplicable": 4
+      },
+      "row_order": [
+        "Muslim-associated / Muslim-majority origins",
+        "Black",
+        "Other"
+      ],
+      "common_percentage_range": [
+        0,
+        85
+      ]
+    },
+    "fig5_population_comparison": {
+      "groups": [
+        "Muslim-majority origin (non-Black)",
+        "Black",
+        "Other immigrant origins"
+      ],
+      "episode_shares": [
+        87.87878787878788,
+        9.090909090909092,
+        3.0303030303030303
+      ],
+      "population_shares": [
+        29.02649959346665,
+        11.449217350326066,
+        59.52428305620728
+      ],
+      "population_lower": [
+        23.342214291850144,
+        8.330920262014823,
+        46.899769426401754
+      ],
+      "population_upper": [
+        37.091581778090195,
+        16.00864879550806,
+        68.32686544613503
+      ],
+      "assigned_episodes": 33,
+      "undetermined_excluded": 9,
+      "countries": [
+        "France",
+        "Germany",
+        "Netherlands",
+        "Sweden",
+        "United Kingdom"
+      ]
+    },
+    "fig6_triggers": {
+      "trigger_order": [
+        "PoliceIncident",
+        "CrimeByImmigrantMinority",
+        "RumouredCrime",
+        "AsylumShelterSiting",
+        "MigrantCampConditions",
+        "FootballCelebration",
+        "OrganisedMarchNoSingleIncident",
+        "ReligiousOffence",
+        "Other"
+      ],
+      "by_type": {
+        "immigrant riot": {
+          "events": 78,
+          "counts": [
+            33,
+            0,
+            0,
+            0,
+            4,
+            6,
+            9,
+            4,
+            22
+          ],
+          "percent": [
+            42.30769230769231,
+            0.0,
+            0.0,
+            0.0,
+            5.128205128205129,
+            7.6923076923076925,
+            11.538461538461538,
+            5.128205128205129,
+            28.205128205128204
+          ]
+        },
+        "native riot": {
+          "events": 43,
+          "counts": [
+            0,
+            13,
+            2,
+            9,
+            0,
+            0,
+            9,
+            0,
+            10
+          ],
+          "percent": [
+            0.0,
+            30.232558139534884,
+            4.651162790697675,
+            20.930232558139537,
+            0.0,
+            0.0,
+            20.930232558139537,
+            0.0,
+            23.25581395348837
+          ]
+        },
+        "native–immigrant clash": {
+          "events": 14,
+          "counts": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            3,
+            1,
+            7
+          ],
+          "percent": [
+            0.0,
+            0.0,
+            0.0,
+            7.142857142857143,
+            7.142857142857143,
+            7.142857142857143,
+            21.428571428571427,
+            7.142857142857143,
+            50.0
+          ]
+        },
+        "inter-immigrant clash": {
+          "events": 20,
+          "counts": [
+            0,
+            2,
+            1,
+            0,
+            3,
+            0,
+            9,
+            1,
+            4
+          ],
+          "percent": [
+            0.0,
+            10.0,
+            5.0,
+            0.0,
+            15.0,
+            0.0,
+            45.0,
+            5.0,
+            20.0
+          ]
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "data/events.csv": "ea13a451826be23a33358ed9ff0f186c35d5f232a59216961139a845012dfbb2",
+    "data/origin_assignments.csv": "ade60a16f283454d2a0eefc0986c70e778b6f9bef12ad8abe7b6896faf3510ba",
+    "data/target_assignments.json": "041ec1bf822bb79132ab09920b82c1db4dc275760eaceb77a04adaecb60239d4",
+    "results/blocks_11_years.csv": "271b30970e1dd72fa84942a9a95cf02d9246d2439f12ec3671b418ccab5fe5ef",
+    "results/main_results.json": "2fe46dd4f7f2942afbebedd27ff68d9a6e02141a351a6086b8a2657738fd2f78",
+    "results/origin_comparison_1990_2024.csv": "0ae4d34f2ed09af3b8c2eb8e00538323cb0f79ede9fdec1148924bdcfe592df6"
+  },
+  "export_appearance": {
+    "fig1_frequency": {
+      "width_inches_at_300_dpi": 9.96,
+      "font_sizes_points": [
+        13.0,
+        14.0,
+        15.0
+      ],
+      "effective_font_points_at_six_inches": [
+        7.831,
+        8.434,
+        9.036
+      ],
+      "minimum_effective_font_points_at_six_inches": 7.831,
+      "axes_limits": [
+        {
+          "x": [
+            -0.15,
+            7.15
+          ],
+          "y": [
+            0.0,
+            36.8
+          ]
+        }
+      ]
+    },
+    "fig2_geography": {
+      "width_inches_at_300_dpi": 10.48,
+      "font_sizes_points": [
+        13.0,
+        14.0,
+        15.0
+      ],
+      "effective_font_points_at_six_inches": [
+        7.443,
+        8.015,
+        8.588
+      ],
+      "minimum_effective_font_points_at_six_inches": 7.443,
+      "axes_limits": [
+        {
+          "x": [
+            -0.5,
+            7.5
+          ],
+          "y": [
+            0.5,
+            -0.5
+          ]
+        },
+        {
+          "x": [
+            -0.5,
+            7.5
+          ],
+          "y": [
+            21.5,
+            -0.5
+          ]
+        },
+        {
+          "x": [
+            0.0,
+            1.0
+          ],
+          "y": [
+            0.5,
+            11.0
+          ]
+        }
+      ]
+    },
+    "fig3_severity_scores": {
+      "width_inches_at_300_dpi": 10.0,
+      "font_sizes_points": [
+        13.0,
+        14.0,
+        15.0
+      ],
+      "effective_font_points_at_six_inches": [
+        7.8,
+        8.4,
+        9.0
+      ],
+      "minimum_effective_font_points_at_six_inches": 7.8,
+      "axes_limits": [
+        {
+          "x": [
+            -0.15,
+            7.15
+          ],
+          "y": [
+            0.0,
+            57.49999999999999
+          ]
+        },
+        {
+          "x": [
+            -0.15,
+            7.15
+          ],
+          "y": [
+            0.0,
+            71.3
+          ]
+        }
+      ]
+    },
+    "fig4_origins_targets": {
+      "width_inches_at_300_dpi": 10.223333333333333,
+      "font_sizes_points": [
+        14.0,
+        15.0
+      ],
+      "effective_font_points_at_six_inches": [
+        8.216,
+        8.803
+      ],
+      "minimum_effective_font_points_at_six_inches": 8.216,
+      "axes_limits": [
+        {
+          "x": [
+            85.0,
+            0.0
+          ],
+          "y": [
+            2.55,
+            -0.55
+          ]
+        },
+        {
+          "x": [
+            0.0,
+            1.0
+          ],
+          "y": [
+            2.55,
+            -0.55
+          ]
+        },
+        {
+          "x": [
+            0.0,
+            85.0
+          ],
+          "y": [
+            2.55,
+            -0.55
+          ]
+        }
+      ]
+    },
+    "fig5_population_comparison": {
+      "width_inches_at_300_dpi": 9.743333333333334,
+      "font_sizes_points": [
+        13.0,
+        14.0,
+        15.0
+      ],
+      "effective_font_points_at_six_inches": [
+        8.005,
+        8.621,
+        9.237
+      ],
+      "minimum_effective_font_points_at_six_inches": 8.005,
+      "axes_limits": [
+        {
+          "x": [
+            0.0,
+            100.0
+          ],
+          "y": [
+            2.4685000000000006,
+            -0.4685
+          ]
+        }
+      ]
+    },
+    "fig6_triggers": {
+      "width_inches_at_300_dpi": 10.31,
+      "font_sizes_points": [
+        13.0,
+        14.0,
+        15.0
+      ],
+      "effective_font_points_at_six_inches": [
+        7.565,
+        8.147,
+        8.729
+      ],
+      "minimum_effective_font_points_at_six_inches": 7.565,
+      "axes_limits": [
+        {
+          "x": [
+            0.0,
+            55.0
+          ],
+          "y": [
+            8.787090000000001,
+            -0.7870900000000001
+          ]
+        }
+      ]
+    }
+  }
+}

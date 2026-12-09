@@ -1,0 +1,498 @@
+{
+  "cases": [
+    {
+      "review_id": "ACLED-REVIEW-11",
+      "title": "Belgian World Cup December component",
+      "country": "BE",
+      "year": 2022,
+      "violent_dates": [
+        "2022-12-06",
+        "2022-12-10",
+        "2022-12-14"
+      ],
+      "acled_ids": [
+        "BEL2750",
+        "BEL2751",
+        "BEL2752",
+        "BEL2753",
+        "BEL2754",
+        "BEL2755"
+      ],
+      "decision": "boundary unresolved",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "Explicit repeated attacks on police; violent headcount unmeasured.",
+      "severity_evidence": "6 December police-based total of 119 arrests; later parliamentary answer gives 127 administrative plus 5 judicial, not additive. Three violent dates also supported.",
+      "composition_evidence": "Moroccan diaspora best estimate; match-level violent-core evidence needed.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Known family; December release includes 27 November only. Verified 1 December violence would bridge November to December; 18 administrative arrests alone do not prove violence. Conditional additional episode count is zero or one; not included in the fixed ten-addition count.",
+      "known_catalogue_component": "EU-095",
+      "sources": [
+        "https://bx1.be/categories/news/espagne-maroc-plusieurs-arrestations-apres-la-fete-dans-le-centre-de-bruxelles/",
+        "https://www.lachambre.be/doc/CCRI/pdf/55/ic947.pdf#page=57",
+        "https://bx1.be/categories/news/coupe-du-monde-foule-en-liesse-apres-la-qualification-du-maroc-18-arrestations-administratives/"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-12",
+      "title": "Pournara Nigerian–Congolese clash",
+      "country": "CY",
+      "year": 2022,
+      "violent_dates": [
+        "2022-10-28"
+      ],
+      "acled_ids": [
+        "CYP1343"
+      ],
+      "decision": "unresolved severity",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "Large clash; 70 additional people identified on camera and wanted, not 70 executed arrests or proven violent offenders.",
+      "severity_evidence": "Occupied camp had 2,150 residents; fire and flight. Attendance in the affected part is unresolved. Tents do not satisfy building criterion.",
+      "composition_evidence": "Nigerian and Congolese asylum seekers.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Current attacked-venue rule permits a possible borderline attendance inference; retain as unresolved rather than categorically excluding camp occupancy. Only one executed arrest confirmed in checked report; reported EUR 1.2 million is new fencing, not damage.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://ny1.com/nyc/all-boroughs/ap-top-news/2022/10/28/fighting-erupts-at-cyprus-migrant-camp-2-hurt-tents-ablaze",
+        "https://knews.kathimerini.com.cy/en/news/mass-arrest-warrants-issued-after-pournara-clash"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-13",
+      "title": "Gellerup/Aarhus disorder",
+      "country": "DK",
+      "year": 2020,
+      "violent_dates": [
+        "2020-06-05",
+        "2020-06-06",
+        "2020-06-07"
+      ],
+      "acled_ids": [
+        "DNK190",
+        "DNK195"
+      ],
+      "decision": "unresolved composition and crowd estimate",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "One report says 50–100 youngsters fired fireworks at police; local resident account attributes disorder to 20–30 youths.",
+      "severity_evidence": "Three nights reported; police parliamentary account supports persistent disorder.",
+      "composition_evidence": "Immigrant-neighbourhood inference; all-age 67% immigrant/descendant share is not required youth share.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Borderline inclusion may be supportable; reconcile actual crowd estimates and immigrant-core evidence before adopting.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://cphpost.dk/2020-06-09/news/danish-news-round-up-shots-fired-and-unrest-at-rasmus-paludan-demo-in-aarhus/",
+        "https://voresbrabrand.dk/urolighederne-i-gellerup-hvad-satte-det-hele-i-gang/",
+        "https://www.ft.dk/samling/20191/almdel/reu/spm/1457/svar/1677165/2221050.pdf"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-14",
+      "title": "Lahr Kurdish march clashes",
+      "country": "DE",
+      "year": 2025,
+      "violent_dates": [
+        "2025-02-13"
+      ],
+      "acled_ids": [
+        "DEU23858"
+      ],
+      "decision": "unresolved detention interpretation",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "120 marchers; violent subgroup not measured.",
+      "severity_evidence": "SWR describes 64 temporary arrests; ACLED describes identification detentions. Need original police terminology.",
+      "composition_evidence": "Kurdish march; local diaspora versus visiting activists requires explicit note.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Violence occurred in Lahr, not the Offenburg ACLED label. Identity checks alone do not pass detention gate. Could qualify as borderline after reconciliation; beyond the 2024 primary panel.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/ausschreitungen-bei-demo-von-kurden-in-lahr-100.html",
+        "https://rdl.de/beitrag/polizei-h-lt-kurdische-demonstrierende-lahr-gewaltsam-fest"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-15",
+      "title": "Mytilene departure protests",
+      "country": "GR",
+      "year": 2020,
+      "violent_dates": [
+        "2020-03-02",
+        "2020-03-04"
+      ],
+      "acled_ids": [
+        "GRC1725",
+        "GRC1741"
+      ],
+      "decision": "unresolved crowd and severity",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "ACLED describes 500 on 2 March and thousands on 4 March; independently separated violent count not established.",
+      "severity_evidence": "More than 2,000 at the port reported on 3 March; presence at violent components needs matching.",
+      "composition_evidence": "Asylum seekers already in Greece.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Four protest days do not establish three violent days. Do not merge unrelated local residents’ late-February violence.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.ekathimerini.com/news/250170/migrants-gather-at-lesvos-port-amid-evacuation-rumors/"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-16",
+      "title": "London Armistice Day violence",
+      "country": "UK",
+      "year": 2023,
+      "violent_dates": [
+        "2023-11-11"
+      ],
+      "acled_ids": [
+        "GBR6936"
+      ],
+      "decision": "unresolved immigration scope",
+      "direction": "native riot",
+      "violent_crowd_evidence": "Right-wing attacks and a separate masked Palestine-march group must be disaggregated.",
+      "severity_evidence": "At least 92 right-wing arrests reported; preventive detentions and other-side arrests overlap.",
+      "composition_evidence": "Opposing a Palestine march is not automatically anti-immigration or anti-immigrant targeting.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Event-specific immigrant targeting and violent crowd estimate remain to be established.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.itv.com/news/2023-11-11/police-brace-for-pro-palestine-protest-as-braverman-remains-under-fire",
+        "https://publications.parliament.uk/pa/cm5804/cmselect/cmhaff/369/report.html"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-17",
+      "title": "Bergen Eritrean clashes",
+      "country": "NO",
+      "year": 2023,
+      "violent_dates": [
+        "2023-09-02"
+      ],
+      "acled_ids": [
+        "NOR1261"
+      ],
+      "decision": "severity not established",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "Reports describe 80–100 or over 100 rioters.",
+      "severity_evidence": "One locality, one day, five arrests, no riot death or documented qualifying destruction/attendance.",
+      "composition_evidence": "Opposing Eritrean communities.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Party attendance could supply a missing gate if independently established; crowd violence alone does not.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.vg.no/nyheter/i/q1dk2z/politiet-til-ntb-fem-personer-siktet-etter-braaket-i-bergen-loerdag"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-18",
+      "title": "Kristiansand Eritrean clashes",
+      "country": "NO",
+      "year": 2023,
+      "violent_dates": [
+        "2023-11-25"
+      ],
+      "acled_ids": [
+        "NOR1374"
+      ],
+      "decision": "severity not established",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "Over 200 rioters reported.",
+      "severity_evidence": "No qualifying separate severity gate established in checked material.",
+      "composition_evidence": "Opposing Eritrean groups.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.vg.no/nyheter/i/zEo2W4/konfrontasjon-ved-eritreisk-arrangement-i-kristiansand-politiet-ber-folk-holde-seg-unna"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-19",
+      "title": "The Hague Eritrean party clash",
+      "country": "NL",
+      "year": 2020,
+      "violent_dates": [
+        "2020-01-04"
+      ],
+      "acled_ids": [
+        "NLD3776"
+      ],
+      "decision": "severity not established",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "100–150 turned against police in local reporting.",
+      "severity_evidence": "Four arrests, one night/locality; attendance inside venue not established.",
+      "composition_evidence": "Eritrean party attendees/opponents.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "ACLED gives 5 January versus Saturday-night evening 4 January. Separate from the 2024 Hague event.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://112vdg.nl/2020/01/bezoekers-op-de-vuist-met-politie-bij-feest-met-eritreeers-in-den-haag/"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-20",
+      "title": "Strasbourg Kurdish protest clashes",
+      "country": "FR",
+      "year": 2021,
+      "violent_dates": [
+        "2021-10-02"
+      ],
+      "acled_ids": [
+        "FRA12203"
+      ],
+      "decision": "no supported severity gate",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "300 later encamped; throwing projectiles occurred; actual violent count unmeasured.",
+      "severity_evidence": "The 700–1,000-person meeting occurred at 13–16h elsewhere; the later 19h Place Arnold confrontation had 300 present and 3 arrests.",
+      "composition_evidence": "Kurdish participants, including visitors from other countries.",
+      "original_definition_decision": "exclude on checked evidence",
+      "primary_origin": "",
+      "uncertainty": "Do not transfer attendance between locations/times. No other supported severity gate.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.dna.fr/faits-divers-justice/2021/10/02/les-kurdes-reunis-a-strasbourg-pour-ocalan"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-21",
+      "title": "Amsterdam Turkish election clashes",
+      "country": "NL",
+      "year": 2023,
+      "violent_dates": [
+        "2023-04-30",
+        "2023-05-07"
+      ],
+      "acled_ids": [
+        "NLD2380",
+        "NLD2384"
+      ],
+      "decision": "severity not established",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "ACLED describes 300 fighting on 7 May; smaller journalist attack on 30 April.",
+      "severity_evidence": "Two days seven days apart, no established third day/1,000 present at violence or 50 arrests.",
+      "composition_evidence": "Turkish diaspora political factions.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "ACLED-only retained candidate; election-wide turnout cannot serve as attendance at the clash.",
+      "known_catalogue_component": "",
+      "sources": [],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-22",
+      "title": "Drancy Turkish–Kurdish fight",
+      "country": "FR",
+      "year": 2022,
+      "violent_dates": [
+        "2022-02-26"
+      ],
+      "acled_ids": [
+        "FRA15626"
+      ],
+      "decision": "severity not established",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "ACLED describes 80 fighting.",
+      "severity_evidence": "Ten injured, six arrests, one locality and one day; no independent severity threshold.",
+      "composition_evidence": "Turkish and Kurdish groups.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "ACLED-only gate screen, not independently source-validated exclusion.",
+      "known_catalogue_component": "",
+      "sources": [],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-23",
+      "title": "Chisinau Armenian–Azerbaijani clash",
+      "country": "MD",
+      "year": 2020,
+      "violent_dates": [
+        "2020-07-22"
+      ],
+      "acled_ids": [
+        "MDA606"
+      ],
+      "decision": "severity and population scope not established",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "ACLED describes 50 Armenians and hundreds of Azerbaijanis.",
+      "severity_evidence": "No injuries, one place and one day; no qualifying attendance/arrest/damage gate shown.",
+      "composition_evidence": "Migration history into Moldova not independently established.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Ethnic labels alone do not establish modern immigrant population. ACLED-only gate screen.",
+      "known_catalogue_component": "",
+      "sources": [],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-24",
+      "title": "Vienne and related Turkish–Armenian confrontations",
+      "country": "FR",
+      "year": 2020,
+      "violent_dates": [
+        "2020-10-28"
+      ],
+      "acled_ids": [
+        "FRA3825",
+        "FRA3827"
+      ],
+      "decision": "wave search unresolved",
+      "direction": "inter-immigrant clash",
+      "violent_crowd_evidence": "ACLED describes 300–400 Armenian blockaders, later 250 Turks.",
+      "severity_evidence": "Possible connected dates/localities in Lyon/Dijon require confirmation of crowd violence, not chanting alone.",
+      "composition_evidence": "Diaspora confrontation plausible; episode-specific crowd origins need sources.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Retained as priority follow-up, not a negative finding about Armenian/Azerbaijani omissions.",
+      "known_catalogue_component": "",
+      "sources": [],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-25",
+      "title": "Moria camp fire and disorder, September 2019",
+      "country": "GR",
+      "year": 2019,
+      "violent_dates": [
+        "2019-09-29"
+      ],
+      "acled_ids": [
+        "GRC975"
+      ],
+      "decision": "severity unresolved",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "Hundreds reported violent.",
+      "severity_evidence": "Four two-storey containers below 25; death in initiating fire cannot automatically count as riot death.",
+      "composition_evidence": "Asylum seekers.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "The camp population of 12,600 is not measured attendance at violence; cause/timing of fire death and actual crowd attendance need clarification.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://reporting.unhcr.org/sites/default/files/UNHCR%20Europe%20Monthly%20Report%20-%20September%202019.pdf"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-26",
+      "title": "Agia/Chania reception-facility disorder",
+      "country": "GR",
+      "year": 2025,
+      "violent_dates": [
+        "2025-09-16",
+        "2025-09-17",
+        "2025-09-18"
+      ],
+      "acled_ids": [
+        "GRC6958",
+        "GRC6961",
+        "GRC6966"
+      ],
+      "decision": "wave and crowd unresolved",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "Multiple nights of disorder; violent count unmeasured.",
+      "severity_evidence": "Occupied facility held 1,013 after transfers; whether 1,000 were present in the affected venue and same-trigger third day unresolved.",
+      "composition_evidence": "Migrants inside Greek facility.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "The 18 September Egyptian–Sudanese fight may be different trigger. Do not manufacture duration by joining every camp disturbance.",
+      "known_catalogue_component": "",
+      "sources": [
+        "https://www.ekathimerini.com/news/1281107/clashes-at-migrant-facility-in-hania-where-over-1000-still-housed/"
+      ],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-27",
+      "title": "Citywest 2025",
+      "country": "IE",
+      "year": 2025,
+      "violent_dates": [
+        "2025-10-21"
+      ],
+      "acled_ids": [
+        "IRL1804"
+      ],
+      "decision": "already included",
+      "direction": "native riot",
+      "violent_crowd_evidence": "Known catalogue episode.",
+      "severity_evidence": "Known catalogue episode.",
+      "composition_evidence": "Known catalogue episode.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Dates are linked ACLED record dates, not a reconstruction of the complete already-catalogued wave.",
+      "known_catalogue_component": "EU-035",
+      "sources": [],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-28",
+      "title": "Torre Pacheco 2025",
+      "country": "ES",
+      "year": 2025,
+      "violent_dates": [
+        "2025-07-11",
+        "2025-07-12",
+        "2025-07-13",
+        "2025-07-14"
+      ],
+      "acled_ids": [
+        "ESP21659",
+        "ESP21747",
+        "ESP21731",
+        "ESP21724"
+      ],
+      "decision": "already included",
+      "direction": "native riot",
+      "violent_crowd_evidence": "Known catalogue episode.",
+      "severity_evidence": "Known catalogue episode.",
+      "composition_evidence": "Known catalogue episode.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Dates are linked ACLED record dates, not a reconstruction of the complete already-catalogued wave.",
+      "known_catalogue_component": "EU-135",
+      "sources": [],
+      "facts": null
+    },
+    {
+      "review_id": "ACLED-REVIEW-29",
+      "title": "Molenbeek football disorder 2025",
+      "country": "BE",
+      "year": 2025,
+      "violent_dates": [
+        "2025-05-04"
+      ],
+      "acled_ids": [
+        "BEL4215"
+      ],
+      "decision": "already included",
+      "direction": "immigrant riot",
+      "violent_crowd_evidence": "Known catalogue episode.",
+      "severity_evidence": "Known catalogue episode.",
+      "composition_evidence": "Known catalogue episode.",
+      "original_definition_decision": "unresolved",
+      "primary_origin": "",
+      "uncertainty": "Dates are linked ACLED record dates, not a reconstruction of the complete already-catalogued wave.",
+      "known_catalogue_component": "EU-101",
+      "sources": [],
+      "facts": null
+    }
+  ],
+  "note": "Unresolved and already-known case families retained from the bounded review. These are not additional included or conclusively excluded rows."
+}

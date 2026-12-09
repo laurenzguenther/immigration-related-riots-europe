@@ -1,4 +1,4 @@
 group,assigned_riots,share_of_assigned_riots,immigrant_origin_population,population_share,population_share_lower,population_share_upper,rate_vs_other,rate_vs_other_population_lower,rate_vs_other_population_upper
-Muslim-majority origin (non-Black),9,0.818182,21358565,0.290265,0.233422,0.370916,18.456188,11.379885,26.344621
-Black,1,0.090909,8424676,0.114492,0.083309,0.160086,5.198983,2.929652,8.201599
-Other immigrant origins,1,0.090909,43799745,0.595243,0.468998,0.683269,1.0,1.0,1.0
+Muslim-majority origin (non-Black),10,0.833333,21358565,0.290265,0.233422,0.370916,20.506876,12.644316,29.271801
+Black,1,0.083333,8424676,0.114492,0.083309,0.160086,5.198983,2.929652,8.201599
+Other immigrant origins,1,0.083333,43799745,0.595243,0.468998,0.683269,1.0,1.0,1.0

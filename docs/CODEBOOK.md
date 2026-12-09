@@ -8,7 +8,7 @@ Missing values are empty cells. Lists inside a cell are separated by semicolons 
 
 ## data/events.csv
 
-One row per reviewed candidate (371 rows), including every candidate that is out of the main series.
+One row per reviewed candidate (381 rows), including every candidate that is out of the main series.
 
 | Column | Meaning |
 |---|---|
@@ -175,3 +175,13 @@ The two case-allocation alternatives vary individual origin judgments while hold
 | W-28 | Muslim-majority origin (non-Black) | Undetermined | Undetermined |
 
 The selected-case stress test sets the explicitly listed 23 assignments to undetermined. It tests a chosen set of case judgments involving participant-origin descriptions, group-specific mobilisation, local population evidence or the interpretation of mixed-crowd reports. Membership is fixed by the event list; this is not a uniform confidence threshold. It includes some assignments supported by official descriptions and therefore differs from removing all low-confidence cases. The combined variant removes the union of that set and low-confidence assignments. Every underlying weight remains available in the CSV.
+
+## ACLED omission supplement
+
+`data/acled_additions_evidence.json` links ten integrated event IDs to the audit IDs, ACLED discovery IDs, source URLs, gate evidence and uncertainties. `data/acled_additions_scores.csv` records ordinal crowd/spread choices and their basis. For uncounted crowds, a 1/1/2 crowd score is a conservative dozens assignment with a hundreds alternative; it is not a measured range of violent participants. `data/acled_review_followups.json` retains unresolved or already-known families outside the included additions. These follow-ups are not newly excluded event rows. The raw ACLED export is not included.
+
+## Principal target assignments and additional London participation
+
+`data/target_assignments.json` supplies six principal target judgments for Figure 4. Each entry is keyed by `event_id` and gives `group`, `confidence`, `reason` and `sources`. `events.csv` retains the original broad target description. The plot applies the judgments when calculating assigned shares. `results/target_comparison.csv` reports the principal assignment and both documented alternatives, with the assigned and full native-event denominators.
+
+For `EU-190-LONDON`, `equal_split__muslim_majority` and `equal_split__black` are each 0.5; the same split applies to the regional equal-split alternative. Its main assignment remains Black. The additional-participation record supplies the source and distinguishes evidence of participation from crowd proportions.
